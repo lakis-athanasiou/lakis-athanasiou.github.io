@@ -9,6 +9,11 @@ Four-decade career spanning physical oil operations and international energy con
 - **Arthur D. Little (1983–1987):** Executed refinery linear programming cost studies for unleaded petrol transitions in Germany (Umweltbundesamt) and Saudi Arabia (MEPA); advised Gasunie, Statoil, and sovereign oil producers.
 - **Mobil Oil UK (1980–1983):** Managed daily fuel scheduling at Coryton refinery during FCC commissioning and North Sea Beryl crude trials; negotiated UK bulk product exchanges.
 
+## Sector-Wide Analytical Contributions
+- **EV/RCV Valuation Framework (1989–1990s):** Prior to the November 1989 water privatisation, no UK equity-market template existed for valuing regulated monopolies. Translated Ian Byatt's Regulatory Capital Value (RCV) construct into the standard EV/RCV equity benchmark—replacing distorted Historical Cost Accounting (HCA) earnings and cash-flow multiples—and applied it across PR94, the 1996 South West Water takeover defence, and the 1997 Windfall Tax.
+- **RoRE & Dividend-Capability Identity (2008):** Derived the analytical dividend-capability formula (`Yield = Dividend / [RAV(1 - G)] = [(Return - G * CoD)/(1 - G)] - g + [dG / (1 - G)]`) isolating Return on Regulated Equity (RoRE) as the driver of sustainable equity distributions; Ofgem and Ofwat later independently adopted RoRE as an official benchmark but only for monitoring utility performance.
+- **Credit-Integrated Equity & Index-Linked Debt Modelling (2000s–Present):** Following the post-2000 shift toward highly leveraged utility balance sheets, integrated Moody's and S&P credit-rating frameworks and index-linked debt accretion directly into equity valuation and regulatory stress-testing models (including Ofgem RIIO-T1 and Ofwat PR14 modelling for the European Investment Bank).
+
 ## About
 Lakis (Pandelakis) Athanasiou is a UK utilities equity research analyst with four decades across physical oil operations, energy consulting, and City equity research.  
 
