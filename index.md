@@ -2,7 +2,11 @@
 
 ## Career Overview
 
-**Lakis (Pandelakis) Athanasiou** is a UK utilities equity research analyst with four decades across physical oil operations, energy consulting, and City equity research. That early grounding in physical energy infrastructure, industrial cost structures, and competition policy enabled a first-principles approach to utilities valuation—cutting past surface accounting numbers to model underlying operational, regulatory, and balance-sheet fundamentals.
+**Lakis (Pandelakis) Athanasiou** is a London-based UK utilities equity research analyst with four decades of experience spanning oil operations, energy consulting, and City financial markets. Following an accelerated mathematics education at secondary school and scientific training at Oxford, his hands-on background in energy infrastructure and competition policy shaped a rigorous valuation approach—looking past surface accounting to model underlying operational, regulatory, and balance-sheet realities.
+
+## Academic Foundation (1970–1979)
+• University College, Oxford (1975–1979): Awarded an Open Scholarship to read Chemistry (MA), placing second across the university in preliminary exams; completed a Part II theoretical chemistry thesis under Professor Norman March and earned a Half-Blue in the hammer throw.
+• Preston Manor Senior High (1970–1975): Completed the full mathematics sequence one to two years ahead of his cohort at a Brent state comprehensive, achieving five Grade-A A-Levels (Pure, Applied, and Higher Maths; Physics; Chemistry) and two Grade-1 S-Levels (Applied Maths and Chemistry), securing a pre-entrance exam unconditional Oxford offer and subsequent Open Scholarship on sitting the optional exam.
 
 ## Pre-City Energy & Consulting Career (1980–1988)
 - **Coopers & Lybrand (1987–1988):** Authored Pakistan national gas pricing policy for a World Bank mission; audited industrial gas pricing during the 1988 British Gas MMC inquiry; advised on restructuring EKO in Greece.
