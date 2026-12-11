@@ -6,8 +6,8 @@ Four-decade career spanning physical oil operations and international energy con
 
 ## Pre-City Energy & Consulting Career (1980–1988)
 - **Coopers & Lybrand (1987–1988):** Authored Pakistan national gas pricing policy for a World Bank mission; audited industrial gas pricing during the 1988 British Gas MMC inquiry; advised on restructuring EKO in Greece.
-- **Arthur D. Little (1983–1987):** Executed refinery linear programming cost studies for unleaded petrol transitions in Germany (Umweltbundesamt) and Saudi Arabia (MEPA); advised Gasunie, Statoil, and sovereign oil producers.
-- **Mobil Oil UK (1980–1983):** Managed daily fuel scheduling at Coryton refinery during FCC commissioning and North Sea Beryl crude trials; negotiated UK bulk product exchanges.
+- **Arthur D. Little (1983–1987):** Core member of the London team executing European refinery LP cost studies for Germany's Umweltbundesamt—breaking refining industry cost resistance to pave the way for European unleaded petrol legislation (Council Directive 85/210/EEC)—alongside Saudi refinery unleaded studies (MEPA) and oil, gas and refinery advisory work for Gasunie, Statoil, sovereign oil producers and independent oil companies.
+- **Mobil Oil UK (1980–1983):** Managed daily fuel scheduling at Coryton refinery during FCC commissioning and North Sea Beryl for lubes trials; negotiated UK bulk product exchanges.
 
 ## Sector-Wide Analytical Contributions
 - **EV/RCV Valuation Framework (1989–1990s):** Prior to the November 1989 water privatisation, no UK equity-market template existed for valuing regulated monopolies. Translated Ian Byatt's Regulatory Capital Value (RCV) construct into the standard EV/RCV equity benchmark—replacing distorted Historical Cost Accounting (HCA) earnings and cash-flow multiples—and applied it across PR94, the 1996 South West Water takeover defence, and the 1997 Windfall Tax.
