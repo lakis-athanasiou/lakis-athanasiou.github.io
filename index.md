@@ -14,25 +14,6 @@ Four-decade career spanning physical oil operations and international energy con
 - **RoRE & Dividend-Capability Identity (2008):** Derived the analytical dividend-capability formula (`Yield = Dividend / [RAV(1 - G)] = [(Return - G * CoD)/(1 - G)] - g + [dG / (1 - G)]`) isolating Return on Regulated Equity (RoRE) as the driver of sustainable equity distributions; Ofgem and Ofwat later independently adopted RoRE as an official benchmark but only for monitoring utility performance.
 - **Credit-Integrated Equity & Index-Linked Debt Modelling (2000s–Present):** Following the post-2000 shift toward highly leveraged utility balance sheets, integrated Moody's and S&P credit-rating frameworks and index-linked debt accretion directly into equity valuation and regulatory stress-testing models (including Ofgem RIIO-T1 and Ofwat PR14 modelling for the European Investment Bank).
 
-## About
-Lakis (Pandelakis) Athanasiou is a UK utilities equity research analyst with four decades across physical oil operations, energy consulting, and City equity research.  
-
-ANALYTICAL CONTRIBUTIONS
-
-- Established RCV Equity Valuation (UBS/UBS Phillips & Drew, 1989–1998): Covered UK water from 1989 privatisation through PR94 and the 1997 Windfall Tax, translating Ian Byatt’s Regulatory Capital Value (RCV) construct into the standard equity benchmark over Historical Cost Accounting (HCA), cash-flow, and dividend metrics. Ranked #1 in Extel (and #1 among water companies) and #1 in Institutional Investor (Feb 1998), anchoring UBS corporate brokerships for Severn Trent, Welsh Water (Hyder), Thames Water, and South West Water.  
-
-- Global Utilities Franchise (Commerzbank Securities, 1998–2000): Recruited, built, and led utilities research desks across UK, Europe, US, and Latin America acting as specialist sales.
-
-- RoRE & Dividend-Capability Mechanics (Collins Stewart, 2005–2007; Evolution Securities, 2007–2011): Covered UK water, gas, networks, and generation—integrating Moody’s/S&P credit frameworks and GB power and global gas analysis. In Nov 2008 formulated the dividend-capability identity: Yield = Dividend / [RAV(1 - G)] = [(Return - G * CoD)/(1 - G)] - g + [dG / (1 - G)], where RAV is Regulatory Asset Value, G is gearing, dG is change in gearing, CoD is cost of debt, and g is real RAV growth. The first term is outturn Cost of Equity (CoE), the Return on Regulated Equity (RoRE), later independently adopted by Ofgem and Ofwat for performance monitoring.
-
-- Regulatory Credit Modelling & Equity Research (2011–Present): Modelled National Grid (Ofgem RIIO-T1) and all 10 UK water & sewerage companies (Ofwat PR14) for the European Investment Bank (EIB). Equity Research Analyst at Agency Partners LLP since 2013 covering National Grid, SSE, Centrica, Drax, Severn Trent, United Utilities, and Pennon—combining credit-stress models with GB power and global gas/LNG modelling for institutional clients.  
-
-PRE-CITY & ACADEMIC FOUNDATION
-
-- Energy Consulting & Oil Operations (1980–1988): Senior Consultant at Coopers & Lybrand (World Bank Pakistan gas pricing report; British Gas 1988 MMC inquiry); Consultant at Arthur D. Little (European and Saudi refinery LP modelling for Umweltbundesamt and MEPA); S&D Analyst at Mobil Oil UK (Coryton Refinery scheduling and UK product exchanges).
-
-- Education: MA Chemistry, University College, Oxford (Open Scholar; 2nd place overall in University Prelims; Part II Theoretical Chemistry thesis under Professor Norman March; Half-Blue, Hammer Throw).
-
 ## Experience & Education
 
 Equity Research Analyst — UK Utilities
@@ -124,7 +105,7 @@ Feb 1989 - 1998
 
 London, United Kingdom
 
-- Sector Coverage and Rankings: Covered the UK water sector at UBS Phillips & Drew from the November 1989 privatisation through Ofwat’s first periodic price review (PR94) and the 1997 Windfall Tax. Ranked #1 UK Water Analyst in the Extel institutional survey in my first year of coverage, ranked #1 in Water in the Institutional Investor survey (February 1998), and maintained top-tier rankings throughout the decade—including ranking #1 among the water companies themselves in Extel surveys.
+- Sector Coverage and Rankings: Covered the UK water sector at UBS Phillips & Drew from the November 1989 privatisation through Ofwat’s first periodic price review (PR94) and the 1997 Windfall Tax. Ranked #1 UK Water Analyst in the Extel institutional survey in the first year of coverage, ranked #1 in Water in the Institutional Investor survey (February 1998), and maintained top-tier rankings throughout the decade—including ranking #1 among the water companies themselves in Extel surveys.
 - Authored UBS Pre-Flotation Sector Study in July 1989: It mapped pre-privatisation cost and operational structure, post-flotation regulatory framework, and conceptual mechanics of earnings and valuation (produced under corporate-broking blackout rules barring published forecasts ahead of the float).
 - RCV Valuation Methodology: Established equity valuation based on Ian Byatt’s Regulatory Capital Value (RCV) framework, translating regulatory accounting into a standardised equity markets benchmark for pricing real allowed returns, capex/opex outperformance, and intrinsic value over arbitrary Historical Cost Accounting (HCA), cash-flow, and dividend-yield metrics.
 - Corporate Broking & Research Independence: Anchored UBS’s franchise as the leading corporate broker in UK water; uncompromising research independence led to losing Southern Water following critical coverage, while institutional authority and management trust helped UBS win corporate brokerships for Severn Trent, Welsh Water (Hyder), and Thames Water alongside existing client South West Water.
@@ -172,7 +153,7 @@ London, United Kingdom
 
 Selected for an extended two-year rotational track (6-month assignments vs. standard 3-month graduate rotations) spanning refinery operations, supply operations, and supply planning—including training at Mobil’s New York HQ and Paulsboro refinery—before taking a full-time Supply Planning role in 1982–1983. Rotations included:
 - Product Location Exchange Planning: Junior member of a two-person team structuring and negotiating Mobil Oil UK’s multi-year bulk refined product location exchanges with rival oil majors across UK refinery hubs (Humber, Teesport, Grangemouth, Stanlow, Milford Haven, Pembroke, Fawley), modelling competitor transport opportunity costs to establish volume bands and location differentials.
-- Refinery Scheduling & Logistics (Coryton Refinery): Fuels ("Black and White") Scheduler (distinct from the lube base oil train), covering fuel oils and gasolines/kerosene/gas oil around Coryton’s newly commissioned Fluid Catalytic Cracking (FCC) unit and early North Sea Beryl crude trials alongside Saudi crude. Issued daily orders for crude runs, unit feeds, tankage allocation, and physical blending, and programmed downstream send-out via marine shipping, rail, and the United Kingdom Oil Pipeline (UKOP).
+- Refinery Scheduling & Logistics (Coryton Refinery): Fuels ("Black and White") Scheduler (distinct from the lube base oil train), covering fuel oils and gasolines/kerosene/gas oil around Coryton’s newly commissioned Fluid Catalytic Cracking (FCC) unit and early North Sea Beryl crude oil for lubes trials alongside Saudi crude. Issued daily orders for crude runs, unit feeds, tankage allocation, and physical blending, and programmed downstream send-out via marine shipping, rail, and the United Kingdom Oil Pipeline (UKOP).
 - Supply Operations: Managed day-to-day scheduling of refinery imports, outputs, and third-party product liftings from London HQ, coordinating in-month Saudi Arabian and North Sea Beryl crude deliveries directly with Mobil’s New York central S&D department.
 
 Skills: Oil Supply Chain Management, Refinery Scheduling, Negotiating
