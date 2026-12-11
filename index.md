@@ -1,8 +1,8 @@
-# Lakis (Pandelakis) Athanasiou
-UK Utilities Analyst | Agency Partners LLP ([LinkedIn](https://www.linkedin.com/in/lakis-athanasiou/))
+**UK Utilities Equity Research Analyst | Agency Partners LLP | Regulated Capital Value (RCV), RoRE & Regulatory Credit Modelling | Ofwat & Ofgem Water and Energy Infrastructure** ([LinkedIn](https://www.linkedin.com/in/lakis-athanasiou/))
 
 ## Career Overview
-Four-decade career spanning physical oil operations and international energy consulting (1980–1988) followed by City utilities equity research and sovereign regulatory modelling (1989–present). That early grounding in physical energy infrastructure, industrial cost structures, and competition policy enabled a first-principles approach to utilities valuation—cutting past surface accounting numbers to model underlying operational, regulatory, and balance-sheet fundamentals.
+
+**Lakis (Pandelakis) Athanasiou** is a UK utilities equity research analyst with four decades across physical oil operations, energy consulting, and City equity research. That early grounding in physical energy infrastructure, industrial cost structures, and competition policy enabled a first-principles approach to utilities valuation—cutting past surface accounting numbers to model underlying operational, regulatory, and balance-sheet fundamentals.
 
 ## Pre-City Energy & Consulting Career (1980–1988)
 - **Coopers & Lybrand (1987–1988):** Authored Pakistan national gas pricing policy for a World Bank mission; audited industrial gas pricing during the 1988 British Gas MMC inquiry; advised on restructuring EKO in Greece.
