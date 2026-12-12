@@ -1,3 +1,39 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Lakis Athanasiou",
+  "alternateName": "Pandelakis Athanasiou",
+  "jobTitle": "UK Utilities Equity Research Analyst",
+  "url": "https://lakis-athanasiou.github.io",
+  "sameAs": [
+    "https://linkedin.com/in/lakis-athanasiou/"
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Agency Partners LLP",
+    "url": "https://agencypartners.co.uk"
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University College, Oxford"
+    }
+  ],
+  "knowsAbout": [
+    "UK Utilities Equity Research",
+    "Regulatory Capital Value (RCV)",
+    "Return on Regulated Equity (RoRE)",
+    "Ofwat Price Reviews",
+    "Ofgem RIIO Price Controls",
+    "Regulatory Credit Modelling",
+    "GB Electricity and Gas Markets",
+    "Refinery Linear Programming"
+  ],
+  "description": "London-based UK utilities equity research analyst with four decades of experience across oil operations, energy consulting, and institutional equity research."
+}
+</script>
+
 **UK Utilities Equity Research Analyst | Agency Partners LLP | Regulated Capital Value (RCV), RoRE & Regulatory Credit Modelling | Ofwat & Ofgem Water and Energy Infrastructure** ([LinkedIn](https://www.linkedin.com/in/lakis-athanasiou/))
 
 ## Career Overview
