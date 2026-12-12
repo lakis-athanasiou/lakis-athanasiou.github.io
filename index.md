@@ -5,9 +5,9 @@
   "name": "Lakis Athanasiou",
   "alternateName": "Pandelakis Athanasiou",
   "jobTitle": "UK Utilities Equity Research Analyst",
-  "url": "https://lakis-athanasiou.github.io",
+  "url": "https://lakis-athanasiou.github.io/",
   "sameAs": [
-    "https://linkedin.com/in/lakis-athanasiou/"
+    "https://www.linkedin.com/in/lakis-athanasiou/"
   ],
   "worksFor": {
     "@type": "Organization",
