@@ -7,8 +7,9 @@
   "jobTitle": "UK Utilities Equity Research Analyst",
   "url": "https://lakis-athanasiou.github.io/",
   "sameAs": [
-    "https://www.linkedin.com/in/lakis-athanasiou/"
-  ],
+    "https://www.linkedin.com/in/lakis-athanasiou/",
+    "https://uk.linkedin.com/in/lakis-athanasiou/"
+    ],
   "worksFor": {
     "@type": "Organization",
     "name": "Agency Partners LLP",
