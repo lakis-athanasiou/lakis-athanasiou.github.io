@@ -1,1 +1,6 @@
 title: Lakis Athanasiou
+description: UK Utilities Equity Research Analyst | Agency Partners LLP | Regulated Capital Value (RCV), RoRE & Regulatory Credit Modelling
+url: "https://lakis-athanasiou.github.io"
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
