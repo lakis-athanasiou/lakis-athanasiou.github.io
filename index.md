@@ -1,3 +1,6 @@
+---
+title: "Lakis Athanasiou | UK Utilities Equity Research Analyst"
+---
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
