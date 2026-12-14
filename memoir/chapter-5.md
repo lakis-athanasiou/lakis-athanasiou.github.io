@@ -1,0 +1,41 @@
+---
+title: "5. Mobil Oil UK: Coryton Refinery and Petroleum Alley (1980–1983) | Lakis Athanasiou"
+---
+
+[← Previous Chapter](/memoir/chapter-4) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-6)
+
+---
+
+# 5. Mobil Oil UK: Coryton Refinery and Petroleum Alley (1980–1983)
+
+## The Brain and the Central Nervous System
+
+In Supply and Distribution (S&D) at Mobil Oil UK, our department sat at the operational centre of the business: between New York headquarters and Coryton refinery on the Thames Estuary for crude scheduling; and between the refinery and Marketing Operations for moving refined products across Britain via the United Kingdom Oil Pipeline (UKOP), coastal shipping, barge, rail, road tanker, and multi-year product location exchanges with rival oil companies. S&D was split into two groups: Supply Operations, day to day to 6 months ahead; and Supply Planning, 6 months to two years ahead.
+Standard graduate trainees rotated through departments in three-month blocks during their first year; Mobil deliberately extended mine to four six-month rotations, which was good because six months gave me enough time to learn the job and actually do something.
+
+## Sitting on the Loo (1980–1981)
+
+One rotation placed me in Supply Planning alongside the senior negotiator running Mobil's product location exchanges. This was likely the most sophisticated swap network in the country at the time. Rather than hauling fuel inefficiently across Britain, we swapped product out of Coryton against rival refineries at the Humber (Conoco, Total, Fina), Teesport (Shell, Phillips), Grangemouth (BP), Stanlow and Ellesmere Port (Shell, Burmah), Milford Haven (Esso, Gulf), Pembroke (Amoco), and Fawley (Esso). Negotiations centred on minimum and maximum volume bands and location differentials. Essentially splitting the transport cost savings. To negotiate well, you had to map competitors' logistics in detail, not just their rail links, barges, pipelines, and coastal tankers, but also the location swaps they already had running with other oil companies, to calculate their true opportunity costs.
+
+The most intricate chain that stayed with me was how we moved heavy fuel oil from Coryton into the North West without shipping a single tonne there ourselves: we delivered fuel oil to Fina for barge lifting on the Thames and took it back on the Humber; handed that volume to Amoco, who railed it into their Midlands terminal and repaid us at Pembroke; and passed the Pembroke barrels to Shell to ship across to Northern Ireland, taking our final repayment at Stanlow, saving Shell the port fees of direct shipping.
+
+Those negotiations took place over long lunches at top London restaurants on generous expense accounts, with me tasked with writing the post-meeting reports. The trick was to keep the opposite side talking while committing every detail to memory; pulling out a notebook at the table would have made them clam up immediately. On one memorable afternoon, after a particularly liquid lunch, I excused myself to the gents, locked myself in a cubicle rather the worse for wear, sat on the closed toilet seat, and frantically scribbled down the competitor freight and swap details I had just gleaned before the claret wiped them from my memory.
+
+## A Giant Playground and Lessons on Risk Skew (1981)
+
+Another six-month rotation took me down to Coryton refinery as the "black and white" scheduler, covering gasolines, kerosene, gas oil, and fuel oils around the newly commissioned Fluid Catalytic Cracking (FCC) unit, distinct from the lubricating base-oil train. This was a period when Coryton was trialling North Sea Beryl crude alongside traditional Arab Light for lube manufacture. To me, the refinery was a giant playground. I loved blending gasoline and fuel oil pools, routing finished product to export tanks, scheduling pipeline pumps, and finding cleaner ways to run the daily numbers.
+Coryton also taught me an immediate lesson in workplace sociology. The testing laboratory was staffed by school leavers rather than graduates, and I quickly realised that treating them with genuine respect mattered enormously: if the lab technicians disliked you, your gasoline or fuel-oil blends had a mysterious habit of testing off-spec. The head of the testing lab, also a non-graduate, and his two senior colleagues kept a strict afternoon ritual of coffee and biscuits in the lab; they took to me enough to initiate me into their small circle, a quiet mark of trust on the plant floor.
+
+Two technical episodes from Coryton stayed with me for a long time. The first was a textbook lesson in asymmetric risk and sheer overconfidence on my part. In Coryton’s lube train, separate from my “black and white” fuels desk, distilled oil was washed with a solvent called furfural to improve its viscosity index, by removing aromatics, leaving behind a purified stream called raffinate. When a batch of raffinate came out off-spec, I scheduled it straight into the newly commissioned FCC unit rather than dumping it into heavy fuel-oil blending, knowing from basic chemistry that it would make a super-premium catalytic cracker feed. Fortunately, the pump crew flagged the non-routine order and halted the transfer until management had the lab run checks. Had the batch been off-spec because of leftover furfural solvent rather than viscosity index, it would have poisoned the FCC catalyst, causing a catastrophic unit shutdown in exchange for a modest blending margin upgrade. Eventually the lab cleared the batch and it went through the FCC cleanly. Management told me afterwards: "Good idea. Next time, check first."
+
+The second was an industry-wide headache across the UK, as refineries brought new FCC units online: blending untreated light cycle oil (LCO) straight from the cracker into road diesel caused sticky gums to form in fuel systems, bringing buses across the country to a halt. Because LCO is rich in reactive olefins and aromatics, running it through a hydrotreater to saturate the olefins and partially hydrogenate the aromatic rings solved the problem immediately. Basic chemistry, once the industry realised what was happening.
+In my final week at Coryton, I was assigned to the pump crews. Clambering over 600,000 barrel crude oil tanks, walking on top of their floating roofs (holding around $17m of crude oil apiece, with a dozen or so on site). Physically turning the valves to fill or transfer intermediate products. I had spent six months scheduling on paper, and it was good to see in practice.
+
+## The Exit (1982–1983)
+
+The other two rotations were to jobs in Supply Operations and Supply Planning. Along the way, Mobil sent me for a week at New York headquarters and a refining course at the Paulsboro refinery in New Jersey, wher I learnt a lot about refinery technology. I was also introduced to APL, the only computer language I ever learned. Once you stopped trying to visualise three-dimensional matrices and treated multi-dimensional arrays abstractly, APL was straightforward. For fun, I wrote a working linear program with full error reporting in six lines of code. The rotations were a steep learning curve which I liked. By 1983, settled into a 'permanent' job in Supply Planning and staring up at a slow corporate ladder, I was getting restless. I started looking through recruitment advertisements in the press, and an opening at Arthur D. Little caught my eye.
+
+
+---
+
+[← Previous Chapter](/memoir/chapter-4) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-6)
