@@ -47,7 +47,7 @@ title: "UK Utilities Equity Research Analyst"
 
 ## Academic Foundation (1970–1979)
 - **University College, Oxford (1975-1979):** Awarded an Open Scholarship to read Chemistry (MA), placing second across the university in preliminary exams; completed a Part II theoretical chemistry thesis under Professor Norman March and earned a Half-Blue in the hammer throw.
-- **Preston Manor Senior High (1970-1975):** Completed the full mathematics sequence one to two years ahead of his cohort at a Brent state comprehensive, achieving five Grade-A A-Levels (Pure, Applied, and Higher Maths; Physics; Chemistry) and two Grade-1 S-Levels (Applied Maths and Chemistry), securing a pre-entrance exam unconditional Oxford offer and subsequent Open Scholarship on sitting the optional exam.
+- **Preston Manor Senior High (1970-1975):** Completed the full mathematics sequence one to two years ahead of his cohort at a Brent state comprehensive, achieving five Grade-A A-Levels (Pure, Applied, and Higher Maths; Physics; Chemistry) and two Grade-1 S-Levels (Applied Maths and Chemistry), securing an unconditional Oxford offer prior to the entrance examination (an exception to standard 1970s Oxford admissions procedure) and subsequently winning an Open Scholarship on sitting the optional exam.
 
 ## Pre-City Energy & Consulting Career (1980–1988)
 - **Coopers & Lybrand (1987–1988):** Authored Pakistan national gas pricing policy for a World Bank mission; audited industrial gas pricing during the 1988 British Gas MMC inquiry; advised on restructuring EKO in Greece.
@@ -223,10 +223,10 @@ Preston Manor Senior High
 
 1970 – 1975
 
-Activities and societies: Captain, School 2nd XI Football; Athletics (Hammer Throw — inspired by finding Olympic hammer thrower and alumnus Mike Ellis's old hammer in the school gym cupboard).
+Activities and societies: Captain, School 2nd XI Football; Athletics, Hammer Throw (inspired by finding 1958 British Empire and Commonwealth Games gold medallist and school alumnus Mike Ellis's old hammer in the gym cupboard).
 
 Brent state comprehensive school attended ages 13 to 18 (University of London School Examinations Board). Completed entire A-level and S-level mathematics sequence one to two years ahead of standard cohort:
 - 1973 (Age 16, Fifth Form): A-Level Pure Mathematics (Grade A).
 - 1974 (Age 17, Lower Sixth): A-Level Applied Mathematics (Grade A), A-Level Higher Mathematics (Grade A), S-Level Applied Mathematics (Grade 1). Higher Mathematics was a specialist third mathematics A-level taken beyond separate Pure Mathematics and Applied Mathematics A-levels, examining undergraduate-level analysis and mechanics at S-level standard.
-- 1974 (Upper Sixth): Awarded a pre-entrance-examination unconditional offer to read Chemistry at University College, Oxford; voluntarily sat the Oxford entrance examination and won an Open Scholarship.
+- 1974 (Upper Sixth): Awarded an unconditional offer to read Chemistry at University College, Oxford prior to the entrance examination (bypassing standard 1970s Oxford entrance procedure); voluntarily sat the November 1974 entrance examination anyway and won an Open Scholarship.
 - 1975 (Age 18, Upper Sixth): A-Level Physics (Grade A), A-Level Chemistry (Grade A), S-Level Chemistry (Grade 1).
