@@ -45,6 +45,10 @@ title: "UK Utilities Equity Research Analyst"
 
 **Lakis (Pandelakis) Athanasiou** is a London-based UK utilities equity research analyst with four decades of experience spanning oil operations, energy consulting, and City financial markets. Following an accelerated mathematics education at secondary school and scientific training at Oxford, his hands-on background in energy infrastructure and competition policy shaped a valuation approach—looking past surface accounting to model underlying operational, regulatory, and balance-sheet realities.
 
+## Pre-City Memoir (1956–1989)
+
+* **[Before the City (1956–1989)](/memoir/):** Seven autobiographical notes covering early life in New Cross and Wembley, accelerated mathematics at Preston Manor Senior High, Chemistry at University College, Oxford, downstream oil operations at Mobil Oil UK, and international energy consulting at Arthur D. Little and Coopers & Lybrand prior to entering the City in February 1989.
+
 ## Academic Foundation (1970–1979)
 - **University College, Oxford (1975-1979):** Awarded an Open Scholarship to read Chemistry (MA), placing second across the university in preliminary exams; completed a Part II theoretical chemistry thesis under Professor Norman March and earned a Half-Blue in the hammer throw.
 - **Preston Manor Senior High (1970-1975):** Completed the full mathematics sequence one to two years ahead of his cohort at a Brent state comprehensive, achieving five Grade-A A-Levels (Pure, Applied, and Higher Maths; Physics; Chemistry) and two Grade-1 S-Levels (Applied Maths and Chemistry), securing an unconditional Oxford offer prior to the entrance examination (an exception to standard 1970s Oxford admissions procedure) and subsequently winning an Open Scholarship on sitting the optional exam.
