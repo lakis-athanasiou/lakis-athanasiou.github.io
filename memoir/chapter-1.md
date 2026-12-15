@@ -42,7 +42,7 @@ Outside school, I briefly endured evening Greek lessons run by mainland Greek te
 
 Instead, I immersed myself in building Airfix classic sailing ships, insisting on exact paints and rigging every line with thread, and collecting weekly encyclopaedia part-works like Everyman Encyclopaedia and the Marshall Cavendish Book of Life, a serious medical series written by hospital consultants and university lecturers that I bound into volumes. By twelve I could define schizophrenia and list twice as many clinical perversions as I can recall as an adult. In 1969 I joined the St John Ambulance Brigade, landing duty at Wasps rugby matches in Sudbury. The free post-match meal mattered less than the sense of institutional belonging (and, naturally, we looked down on the Red Cross).
 
-## Luck and a Summer Misunderstanding (1970-1972)
+## Luck and a Summer Misunderstanding (1970–1972)
 
 A lucky break in 1970. When East Lane ended, I was allocated to Preston Manor Senior High, an ex-grammar comprehensive where the teachers still wore gowns. The older grammar-stream fifth-formers looked down on the comprehensive intake, though the A stream was largely immune. I stayed near the top of the class, behind the girls in most subjects, but consistently first in mathematics, history, and Latin. Our Latin master was a short, bald, wizened Irishman kept on past retirement age; I couldn't resist cracking jokes in his class and spent plenty of lessons banished to the corridor, yet always came top in his exams. I was genuinely fond of the old man and wish I had given him an easier time.
 
