@@ -43,7 +43,9 @@ title: "UK Utilities Equity Research Analyst"
 
 ## Career Overview
 
-**Lakis (Pandelakis) Athanasiou** is a London-based UK utilities equity research analyst with four decades of experience spanning oil operations, energy consulting, and City financial markets. Following an accelerated mathematics education at secondary school and scientific training at Oxford, his hands-on background in energy infrastructure and competition policy shaped a valuation approach—looking past surface accounting to model underlying operational, regulatory, and balance-sheet realities.
+Before entering the City in 1989, **Lakis (Pandelakis) Athanasiou** worked on 1980s consulting assignments that helped shape European and Middle East unleaded gasoline rules, UK gas competition remedies, and national energy pricing policy.
+
+Now a London-based UK utilities equity research analyst with four decades of experience spanning oil operations, energy consulting, and City financial markets, his accelerated mathematics education at secondary school, scientific training at Oxford, and hands-on background in energy infrastructure and competition policy informed a valuation approach, looking past surface accounting to model underlying operational, regulatory, and balance-sheet realities.
 
 ## Pre-City Memoir (1956–1989)
 
