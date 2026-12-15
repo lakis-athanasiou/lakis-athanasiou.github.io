@@ -35,7 +35,7 @@ title: "UK Utilities Equity Research Analyst"
     "GB Electricity and Gas Markets",
     "Refinery Linear Programming"
   ],
-  "description": "London-based UK utilities equity research analyst with four decades of experience across oil operations, energy consulting, and institutional equity research."
+  "description": "Before entering the City in 1989, Lakis Athanasiou worked on 1980s consulting assignments that helped shape European and Middle East unleaded gasoline rules, UK gas competition remedies, and national energy pricing policy, before a four-decade career in UK utilities equity research."
 }
 </script>
 
