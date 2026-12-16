@@ -43,7 +43,7 @@ title: "UK Utilities Equity Research Analyst"
 
 ## Career Overview
 
-**Lakis (Pandelakis) Athanasiou** is a London-based UK utilities equity research analyst with four decades of experience across downstream oil operations, energy consulting, and institutional equity research.
+**Lakis (Pandelakis) Athanasiou** is a London-based UK utilities equity research analyst with over four decades of experience across downstream oil operations, energy consulting, and institutional equity research. This site serves as a personal career archive and background record covering that period.
 
 Before entering the City in February 1989, he worked in supply planning and refinery scheduling at Mobil Oil UK, executed refinery linear programming studies on European and Middle East unleaded gasoline transitions at Arthur D. Little, and advised on UK gas competition policy and developing-world energy pricing at Coopers & Lybrand. That operational, mathematical, and regulatory background anchors his equity research, focusing on underlying cash flows, regulatory mechanics, and balance-sheet structure rather than headline accounting earnings.
 
