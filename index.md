@@ -77,47 +77,27 @@ Before entering the City in February 1989, he worked in supply planning and refi
 
 ### Independent Utilities & Regulatory Consultant
 **Independent Consultant** | 2011 - 2013 | London, United Kingdom
-- **Sovereign Infrastructure Lending Advisory (EIB):** Stepped back from full-time sell-side research following Investec’s acquisition of Evolution Securities to accept regulatory modelling mandates for the European Investment Bank (EIB) ahead of major UK infrastructure lending facilities.
+- **Sovereign Infrastructure Lending Advisory (EIB):** Stepped back from full-time sell-side research following Investec’s acquisition of Evolution Securities to accept regulatory modelling mandates for the European Investment Bank (EIB) ahead of multi-billion UK electricity, gas and water infrastructure lending facilities.
 - **Dynamic Ofgem RIIO-T1/GD1 Price-Control Modelling (National Grid):** Built recursive regulatory and IFRS models precisely replicating Ofgem's RIIO Price Control Financial Model (PCFM), Annual Iteration Process, and totex incentive mechanisms across National Grid Electricity Transmission (NGET) and National Grid Gas (NGG, covering gas transmission, all four gas distribution networks, and regulated gas metering). Simulated multi year macroeconomic, operational, and Competition Commission cost of equity stress scenarios through RIIO-1 and into RIIO-2 to test PMICR and FFO/Debt credit metrics under Moody's and S&P frameworks.
 - **Unified Ofwat PR14 Sector Modelling (All 10 WaSCs):** Modelled all 10 UK water and sewerage companies (WaSCs), including securitised debt structures, under Ofwat’s PR14 methodology for EIB credit-metric and lending analysis, consolidating precisely the full functionality of Ofwat’s multi workbook per company model suite into a single unified Excel workbook.
 
-Equity Research Analyst — UK Utilities
+### Equity Research Analyst — UK Utilities
+**Evolution Securities** | 2007 - 2011 | London, United Kingdom
+- **Full-Sector UK Utilities Coverage:** Conducted UK utilities equity research across water, gas, electricity networks, and power generation ahead of the firm’s acquisition by Investec in 2011, extending fundamental analysis into global gas market fundamentals, biomass supply chains, overseas power generation markets (International Power, Centrica), and field-by-field modelling of Centrica’s mature upstream gas production assets.
+- **Regulated Dividend Capability & RoRE Parametrisation (Nov 2008 – May 2009):** Developed a cash-flow decomposition in November 2008 (expanded in May 2009) to parametrise forward cash flows and isolate the underlying drivers of sustainable utility dividends, correlating closely with full bottom-up financial models, to be able to show how dividends are driven: Yield = Dividend / [RCV(1 - G)] = [(Return - G * CoD)/(1 - G)] - g + [dG / (1 - G)], where RCV is Regulatory Capital Value, Return is all-in real return on RCV (absorbing totex, financing, and operational/ODI incentives), CoD is cost of debt, G is gearing, dG is change in gearing, and g is real RCV growth. The first term captures achieved Return on Regulated Equity (RoRE), separating genuine operational and financing performance from growth defunding (-g) and leverage expansion [dG / (1 - G)].
+- **Index-Linked Debt & Credit-Integrated Valuation:** Continued integrating credit metric and index-linked debt modelling into equity valuation to capture how capital structure, inflation accretion, and rating-agency thresholds drove financeability and equity value.
 
-Evolution Securities
+### Equity Research Analyst — UK Utilities
+**Collins Stewart Securities** | 2005 - 2007 | London, United Kingdom
+- **Power Generation & Wholesale Electricity Markets:** Returned to institutional equity research, initially commissioned to author a report on British Energy when Collins Stewart’s proprietary QUEST valuation framework was not able to analyse the company adequately, leading to a full-time role building fundamental coverage across UK power generation (requiring granular analysis of competitive GB wholesale electricity markets for Drax and International Power, and for International Power also Australian NEM, ERCOT, and NEPOOL).
+- **Parametrised Valuation & British Energy "Consensus-o-meter" (2007):** Consistently aimed to parametrise financial models to isolate the key operational and financial drivers behind valuation rather than relying on "wall of numbers" financial tables, and standard financial metrics. Applied this approach in 2007 through the British Energy "Consensus-o-meter", breaking down the pence per share valuation gap against market consensus into explicit drivers across nuclear output, AGR reactor life extensions, wholesale power prices, balance sheet refinancing, discount rate and new nuclear build. 
+- **UK Water & Regulated Networks Coverage:** Re-initiated dedicated UK water and regulated networks research in 2006, which also provided institutional research backing to anchor the pre-existing corporate broking client Northumbrian Water.
+- **Capital Structure & Credit-Integrated Valuation:** Broadened analytical scope in regulated utilities to address the post-2000 shift toward balance-sheet leverage, integrating credit-rating agency frameworks (Moody’s, S&P) and debt-investor perspectives directly into equity valuation models.
 
-2007 - 2011
+- **Capital Structure and Credit Integrated Valuation:** Broadened analytical scope in regulated utilities to address the post-2000 shift toward balance sheet leverage, integrating credit rating agency frameworks (Moody's, S&P) and debt investor perspectives directly into equity valuation models, also seeking to parametrise the metrics to show what were the drivers..
 
-London, United Kingdom
-
-- Full-Sector UK Utilities Coverage: Conducted UK utilities equity research across water, gas, electricity networks, and power generation ahead of the firm’s acquisition by Investec in 2011, extending fundamental analysis into global gas market fundamentals, biomass supply chains, overseas power generation markets (International Power, Centrica), and field-by-field modelling of Centrica’s mature upstream gas production assets.
-- Regulated Dividend Capability & RoRE Parametrisation (Nov 2008 – May 2009): Developed a cash-flow decomposition in November 2008 (expanded in May 2009) to parametrise forward cash flows and isolate the underlying drivers of sustainable utility dividends—correlating closely with full bottom-up financial models while cutting through multi-sheet arithmetic: Yield = Dividend / [RCV(1 - G)] = [(Return - G * CoD)/(1 - G)] - g + [dG / (1 - G)], where RCV is Regulatory Capital Value, Return is all-in real return on RCV (absorbing totex, financing, and operational/ODI incentives), CoD is cost of debt, G is gearing, dG is change in gearing, and g is real RCV growth. The first term captures achieved Return on Regulated Equity (RoRE), separating genuine operational and financing performance from growth funding (-g) and leverage expansion [dG / (1 - G)].
-- Index-Linked Debt & Credit-Integrated Valuation: Continued integrating credit-metric and index-linked debt modelling into equity valuation to capture how capital structure, inflation accretion, and rating-agency thresholds drove equity value.
-
-Skills: Equity Research, Utilities, Financial Modeling, Credit Analysis, Energy Markets
-
-UK Utilities Analyst
-
-Collins Stewart Securities
-
-2005 - 2007
-
-London, United Kingdom
-
-- Power Generation & Wholesale Electricity Markets: Returned to institutional equity research—initially commissioned to author a specialist report on British Energy where Collins Stewart’s proprietary QUEST valuation framework fell short, leading to a full-time role building fundamental coverage across UK power generation (requiring granular analysis of competitive wholesale electricity markets for Drax and International Power, and for International Power also Australian NEM, ERCOT, and NEPOOL).
-- Parametrised Valuation & British Energy "Consensus-o-meter" (2007): Consistently aimed to parametrise financial models to isolate the key operational and financial drivers behind valuation rather than relying on opaque spreadsheet arithmetic. Applied this approach in 2007 through the British Energy "Consensus-o-meter", breaking down the pence per share valuation gap against market consensus into explicit drivers across nuclear output, AGR reactor life extensions, wholesale power prices, balance sheet refinancing, discount rate and new nuclear build. 
-- UK Water & Regulated Networks Coverage: Re-initiated dedicated UK water and regulated networks research in 2006, which also provided institutional research backing to anchor existing corporate broking client Northumbrian Water.
-- Capital Structure & Credit-Integrated Valuation: Broadened analytical scope in regulated utilities to address the post-2000 shift toward balance-sheet leverage, integrating credit-rating agency frameworks (Moody’s, S&P) and debt-investor perspectives directly into equity valuation models.
-
-Skills: Equity Research, Utilities, Energy Markets, Credit Analysis, Financial Modeling
-
-Personal goal pursuit
-
-Career break
-
-2000 – 2005
-
-London, United Kingdom
-
+### Personal goal pursuit
+**Career break** | 2000 - 2005 | London, United Kingdom
 Took a planned five-year sabbatical following Commerzbank's exit from global cash equities before returning to institutional equity research in 2005.
 
 Global Head of Utilities Equity Research & Specialist Sales
