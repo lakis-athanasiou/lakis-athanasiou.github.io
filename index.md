@@ -109,77 +109,42 @@ Took a planned five-year sabbatical following Commerzbank's exit from global cas
 **UBS** | 1989 - 1998 | London, United Kingdom
 - **Sector Coverage and Rankings:** Covered the UK water sector at UBS Phillips & Drew from the November 1989 privatisation through Ofwat’s first periodic price review (PR94) and the 1997 Windfall Tax. Ranked #1 UK Water Analyst in the Extel institutional survey in the first year of coverage, ranked #1 in Water in the Institutional Investor survey (February 1998), and maintained top-tier rankings throughout the decade, including ranking #1 among the water companies themselves in Extel surveys.
 - **Pre-Flotation Sector Study (July 1989):** Authored UBS Phillips & Drew's pre-flotation sector study ahead of the November 1989 float, mapping pre-privatisation cost and operational structures, the post-flotation regulatory framework, and conceptual mechanics of earnings and valuation as corporate broking blackout rules barred published forecasts.
-- **RCV Valuation Methodology:** Pioneered equity valuation built on Ian Byatt's Regulatory Capital Value (RCV) framework as Ofwat introduced it during the 1992–1994 PR94 review, translating regulatory accounting into the standard EV/RCV equity benchmark over Historical Cost Accounting (HCA) earnings, cash flow, and dividend yield metrics. And applying it in the 1996 South West Water takeover defence to show competing bids stood below RCV.
+- **RCV Valuation Methodology:** Pioneered equity valuation built on Ian Byatt's Regulatory Capital Value (RCV) framework as Ofwat introduced it during the 1992–1994 PR94 review, translating regulatory accounting into the standard EV/RCV equity benchmark over Historical Cost Accounting (HCA) earnings, cash flow, and dividend yield metrics.
 - **Corporate Broking & Research Independence:** Led the sector research, institutional investor access, and direct CEO, FD, and board relationships alongside specialist sales that secured UBS's corporate broking mandates for Severn Trent, Welsh Water (Hyder), and Thames Water alongside existing sole client South West Water, while maintaining research independence that cost UBS the Southern Water brokership following critical coverage.
 - **1996 South West Water Takeover Defence:** During competing bids from Severn Trent and Wessex Water, demonstrated via EV/RCV analysis that both offers stood at a discount to RCV despite market focus on superficially attractive accounting cash-flow multiples. As sole broker to South West Water, UBS stepped down temporarily from its joint brokership with Severn Trent to defend South West Water, and was reinstated by Severn Trent after the MMC blocked both bids on comparative competition grounds.
 
-
 ### Senior Consultant, Energy, Water and Transport Group
+**Coopers & Lybrand Consulting** | 1987 - 1989 | London, United Kingdom
+- **World Bank Gas Pricing & Economic Policy (Pakistan):** Seconded to a multi-sector World Bank economic mission in Pakistan (alongside an upstream C&L colleague covering the Sui gas fields) to author the downstream national gas pricing policy report, executing a full gas utilisation and depletion-premium economic study of Pakistan’s mature gas economy and interviewing board-level management across the country’s gas distribution utilities.
+- **UK Competition Regulation & Industrial Gas Pricing (1988 British Gas MMC Inquiry):** Advised British Gas during its landmark 1988 Monopolies and Mergers Commission (MMC) inquiry, uncovering and auditing internal regional salesman pricing records across its industrial and commercial supply portfolio; demonstrating how bespoke, customer-by-customer pricing just below alternative-fuel switching thresholds (including process-specific factors such as differential ceramic reject rates for gas versus gas oil) operated along the demand curve following the mid-1980s oil price collapse, a practice subsequently prohibited by the MMC in favour of published tariff schedules. 
+- **Downstream Oil Restructuring (EKO, Greece):** Conducted operational diagnostics, decision-flow mapping, and organisational restructuring analysis across senior management for EKO, the nationalised former Esso refining and marketing business in Greece.
 
-Coopers & Lybrand Consulting
-
-1987 – Nov 1988
-
-London, United Kingdom
-
-- World Bank Gas Pricing & Economic Policy (Pakistan): Seconded to a multi-sector World Bank economic mission in Pakistan (alongside an upstream C&L colleague covering the Sui gas fields) to author the downstream national gas pricing policy report, executing a full gas utilisation and depletion-premium economic study of Pakistan’s mature gas economy and interviewing board-level management across the country’s gas distribution utilities.
-- UK Competition Regulation & Industrial Gas Pricing (British Gas MMC Inquiry): Advised British Gas during its landmark 1988 Monopolies and Mergers Commission (MMC) inquiry, uncovering and auditing internal regional salesman pricing records across its industrial and commercial supply portfolio; demonstrating how bespoke, customer-by-customer pricing just below alternative-fuel switching thresholds (including process-specific factors such as differential ceramic reject rates for gas versus gas oil) operated along the demand curve following the mid-1980s oil price collapse, a practice subsequently prohibited by the MMC in favour of published tariff schedules. 
-- Downstream Oil Restructuring (EKO, Greece): Conducted operational diagnostics, decision-flow mapping, and organisational restructuring analysis across senior management for EKO, the nationalised former Esso refining and marketing business in Greece.
-
-Skills: Gas Utilities, Energy Economics, Energy Policy, Organisational Structures
-
-Consultant, London Energy Group
-
-Arthur D. Little (ADL)
-
-1983 - 1987
-
-London, United Kingdom
-
+### Consultant, London Energy Group
+**Arthur D. Little (ADL)** | 1983 - 1987 | London, United Kingdom
 Member of the London Energy Group covering Europe, Middle East, and Africa, alongside ADL’s Cambridge, Massachusetts and Dallas offices covering the Americas, Asia, and Australasia. Projects included:
-- European Unleaded Gasoline Refinery Study (Umweltbundesamt / UBA): Joined the London project lead alongside ADL's Cambridge, Massachusetts team (who had executed the prior US EPA study) on a refinery-by-refinery, process-unit-level Linear Programming (LP) cost study for West Germany's Federal Environment Agency, modelling assigned European countries. Quantified capital and operating costs for removing lead from gasoline to enable catalytic converters—establishing an independent, process level cost baseline accepted by regulators and oil companies that countered industry cost objections during negotiations over mandating European unleaded gasoline (Council Directive 85/210/EEC). Travelled to Cambridge to run the LP models directly on ADL's mainframes and transcribe results after transatlantic communications proved unreliable, co-presented findings in Berlin with the London project lead, and provided sole technical support to UBA leadership at the 1984 DGMK/ÖGEW congress in Innsbruck.
-- Middle East Refining & Capability Transfer: Executed an equivalent refinery-by-refinery cost study for the transition to unleaded gasoline across Saudi Arabian refineries for MEPA (Meteorology and Environmental Protection Administration), including collection of detailed refinery cost and operational data for the LP models. Trained two MEPA junior executives in refinery LP modelling at ADL’s Cambridge, Massachusetts headquarters, so they could execute the LP runs and transcribe the results.
-- Refining Upgrades, Training & European Gas Utilities: Conducted economic analysis for Fluid Catalytic Cracking (FCC) and refinery upgrading projects across Europe; co-authored and delivered a two-day technical refining course to Statoil in Norway; and executed European gas utilisation and inter-fuel substitution studies for Gasunie.
-- Global Oil Market & Sovereign Advisory: Contributed to ADL’s flagship quarterly global oil market and pricing outlook (formerly produced for OPEC) for sovereign producers including Abu Dhabi and Venezuela, as well as independent oil companies.
+- **European Unleaded Gasoline Refinery Study (Umweltbundesamt /UBA):** Joined the London project lead alongside ADL's Cambridge, Massachusetts team (who had executed the prior US EPA study) on a refinery-by-refinery, process-unit-level Linear Programming (LP) cost study for West Germany's Federal Environment Agency, modelling assigned European countries. Quantified capital and operating costs for removing lead from gasoline to enable catalytic converters—establishing an independent, process level cost baseline accepted by regulators and oil companies that countered industry cost objections during negotiations over mandating European unleaded gasoline (Council Directive 85/210/EEC). Travelled to Cambridge to run the LP models directly on ADL's mainframes and transcribe results after transatlantic communications proved unreliable, co-presented findings in Berlin with the London project lead, and provided sole technical support to UBA leadership at the 1984 DGMK/ÖGEW congress in Innsbruck.
+- **Middle East Refining & Capability Transfer:** Executed an equivalent refinery-by-refinery cost study for the transition to unleaded gasoline across Saudi Arabian refineries for MEPA (Meteorology and Environmental Protection Administration), including collection of detailed refinery cost and operational data for the LP models. Trained two MEPA junior executives in refinery LP modelling at ADL’s Cambridge, Massachusetts headquarters, so they could execute the LP runs and transcribe the results.
+- **Refining Upgrades, Training & European Gas Utilities:** Conducted economic analysis for Fluid Catalytic Cracking (FCC) and refinery upgrading projects across Europe; co-authored and delivered a two-day technical refining course to Statoil in Norway; and executed European gas utilisation and inter-fuel substitution studies for Gasunie.
+- **Global Oil Market & Sovereign Advisory:** Contributed to ADL’s flagship quarterly global oil market and pricing outlook (formerly produced for OPEC) for sovereign producers including Abu Dhabi and Venezuela, as well as independent oil companies.
 
-Skills: Refinery Economics, Linear Programming, Energy Policy, Gas Utilities
-
-Supply & Distribution (S&D) Analyst
-
-Mobil Oil UK
-
-Sep 1980 - 1983
-
-London, United Kingdom
-
+### Supply & Distribution (S&D) Analyst
+**Mobil Oil UK** | 1980 - 1983 | London, United Kingdom
 Selected for an extended two-year rotational track (6-month assignments vs. standard 3-month graduate rotations) spanning refinery operations, supply operations, and supply planning—including training at Mobil’s New York HQ and Paulsboro refinery—before taking a full-time Supply Planning role in 1982–1983. Rotations included:
-- Product Location Exchange Planning: Junior member of a two-person team structuring and negotiating Mobil Oil UK’s multi-year bulk refined product location exchanges with rival oil majors across UK refinery hubs (Humber, Teesport, Grangemouth, Stanlow, Milford Haven, Pembroke, Fawley), modelling competitor transport opportunity costs to establish volume bands and location differentials.
-- Refinery Scheduling & Logistics (Coryton Refinery): Fuels ("Black and White") Scheduler (distinct from the lube base oil train), covering fuel oils and gasolines/kerosene/gas oil around Coryton’s newly commissioned Fluid Catalytic Cracking (FCC) unit and early North Sea Beryl crude oil for lubes trials alongside Saudi crude. Issued daily orders for crude runs, unit feeds, tankage allocation, and physical blending, and programmed downstream send-out via marine shipping, rail, and the United Kingdom Oil Pipeline (UKOP).
-- Supply Operations: Managed day-to-day scheduling of refinery imports, outputs, and third-party product liftings from London HQ, coordinating in-month Saudi Arabian and North Sea Beryl crude deliveries directly with Mobil’s New York central S&D department.
+- **Product Location Exchange Planning:** Junior member of a two-person team structuring and negotiating Mobil Oil UK’s multi-year bulk refined product location exchanges with rival oil majors across UK refinery hubs (Humber, Teesport, Grangemouth, Stanlow, Milford Haven, Pembroke, Fawley), modelling competitor transport opportunity costs to establish volume bands and location differentials.
+- **Refinery Scheduling & Logistics (Coryton Refinery):** Fuels ("Black and White") Scheduler (distinct from the lube base oil train), covering fuel oils and gasolines/kerosene/gas oil around Coryton’s newly commissioned Fluid Catalytic Cracking (FCC) unit and early North Sea Beryl crude oil for lubes trials alongside Saudi crude. Issued daily orders for crude runs, unit feeds, tankage allocation, and physical blending, and programmed downstream send-out via marine shipping, rail, and the United Kingdom Oil Pipeline (UKOP).
+- **Supply Operations:** Managed day-to-day scheduling of refinery imports, outputs, and third-party product liftings from London HQ, coordinating in-month Saudi Arabian and North Sea Beryl crude deliveries directly with Mobil’s New York central S&D department.
 
-Skills: Oil Supply Chain Management, Refinery Scheduling, Negotiating
-
-University College, Oxford
-
-MA, Chemistry
-
-1975 – 1979
-
-Activities and societies:  Oxford University Athletic Club (Half-Blue, Hammer Throw); Univ Players.
-
-University College (Open Scholar).
+### University College, Oxford
+**Chemistry MA** | 1975 - 1979 |
+**Activities and societies:**  Oxford University Athletic Club (Half-Blue, Hammer Throw); Univ Players.
+**University College (Open Scholar)**
 - Ranked 2nd across the University in Chemistry Preliminary Examinations.
 - Part II thesis in the Theoretical Chemistry Laboratory under Professor Norman March: Electronic Structure of Transition Metal Ions in Highly Conducting Media.
 
-Preston Manor Senior High
-
-5 A-Levels (Grade A) & 2 S-Levels (Grade 1): Pure, Applied & Higher Maths, Physics, Chemistry
-
-1970 – 1975
-
-Activities and societies: Captain, School 2nd XI Football; Athletics, Hammer Throw (inspired by finding 1958 British Empire and Commonwealth Games gold medallist and school alumnus Mike Ellis's old hammer in the gym cupboard).
-
-Brent state comprehensive school attended ages 13 to 18 (University of London School Examinations Board). Completed entire A-level and S-level mathematics sequence one to two years ahead of standard cohort:
+### Preston Manor Senior High
+**5 A-Levels (Grade A) & 2 S-Levels (Grade 1):** Pure, Applied & Higher Maths, Physics, Chemistry | 1970 - 1975 |
+**Activities and societies:** Captain, School 2nd XI Football; Athletics, Hammer Throw (inspired by finding 1958 British Empire and Commonwealth Games gold medallist and school alumnus Mike Ellis's old hammer in the gym cupboard).
+**Brent state comprehensive school attended ages 13 to 18 (University of London School Examinations Board). Completed entire A-level and S-level mathematics sequence one to two years ahead of standard cohort:**
 - 1973 (Age 16, Fifth Form): A-Level Pure Mathematics (Grade A).
 - 1974 (Age 17, Lower Sixth): A-Level Applied Mathematics (Grade A), A-Level Higher Mathematics (Grade A), S-Level Applied Mathematics (Grade 1). Higher Mathematics was a specialist third mathematics A-level taken beyond separate Pure Mathematics and Applied Mathematics A-levels, examining undergraduate-level analysis and mechanics at S-level standard.
 - 1974 (Upper Sixth): Awarded an unconditional offer to read Chemistry at University College, Oxford prior to the entrance examination (bypassing standard 1970s Oxford entrance procedure); voluntarily sat the November 1974 entrance examination anyway and won an Open Scholarship.
