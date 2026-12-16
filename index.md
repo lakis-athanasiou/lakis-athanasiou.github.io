@@ -120,7 +120,7 @@ Took a planned five-year sabbatical following Commerzbank's exit from global cas
 - **Downstream Oil Restructuring (EKO, Greece):** Conducted operational diagnostics, decision-flow mapping, and organisational restructuring analysis across senior management for EKO, the nationalised former Esso refining and marketing business in Greece.
 
 ### Consultant, London Energy Group
-**Arthur D. Little ** | 1983 - 1987 | London, United Kingdom
+**Arthur D. Little ** | 1983 - 1987 | London, United Kingdom<br>
 Member of the London Energy Group covering Europe, Middle East, and Africa, alongside ADL’s Cambridge, Massachusetts and Dallas offices covering the Americas, Asia, and Australasia.
 Projects included:
 - **European Unleaded Gasoline Refinery Study (Umweltbundesamt /UBA):** Joined the London project lead alongside ADL's Cambridge, Massachusetts team (who had executed the prior US EPA study) on a refinery by refinery, process unit level Linear Programming (LP) cost study for West Germany's Federal Environment Agency, modelling assigned European countries. Quantified capital and operating costs for removing lead from gasoline to enable catalytic converters, establishing an independent, process level cost baseline accepted by regulators and oil companies that countered industry cost objections during negotiations over mandating European unleaded gasoline (Council Directive 85/210/EEC). Travelled to Cambridge Mass. to run the LP models directly on ADL's mainframes and transcribe results after transatlantic communications proved unreliable, co-presented findings in Berlin with the London project lead, and provided sole technical support to UBA leadership at the 1984 DGMK/ÖGEW congress in Innsbruck.
@@ -129,7 +129,7 @@ Projects included:
 - **Global Oil Market & Sovereign Advisory:** Contributed to ADL’s flagship quarterly global oil market and pricing outlook (formerly produced for OPEC) for sovereign producers including Abu Dhabi and Venezuela, as well as independent oil companies.
 
 ### Supply & Distribution (S&D) Analyst
-**Mobil Oil UK** | 1980 - 1983 | London, United Kingdom
+**Mobil Oil UK** | 1980 - 1983 | London, United Kingdom<br>
 Selected for an extended two-year rotational track (6 month assignments vs. standard 3 month graduate rotations) spanning refinery operations, supply operations, and supply planning, including training at Mobil’s New York HQ and Paulsboro refinery before taking a full time Supply Planning role in 1982–1983. 
 Rotations included:
 - **Product Location Exchange Planning:** Junior member of a two person team structuring and negotiating Mobil Oil UK’s multi-year bulk refined product location exchanges with rival oil majors across UK refinery hubs (Humber, Teesport, Grangemouth, Stanlow, Milford Haven, Pembroke, Fawley), modelling competitor transport opportunity costs to establish volume bands and location differentials.
