@@ -105,24 +105,15 @@ Took a planned five-year sabbatical following Commerzbank's exit from global cas
 - **Institutional Rankings:** Achieved a high Extel ranking with the newly established European utilities research team, which came across from UBS with me, before Commerzbank closed its cash equities business.
 - **Global Expansion & Strategic Retrenchment:** Initiated recruitment to expand utilities research coverage into Russia and Japan prior to Commerzbank's exit from global cash equities.
 
-
 ### UK Water Equity Research Analyst
-**
-UBS
+**UBS** | 1989 - 1998 | London, United Kingdom
+- **Sector Coverage and Rankings:** Covered the UK water sector at UBS Phillips & Drew from the November 1989 privatisation through Ofwat’s first periodic price review (PR94) and the 1997 Windfall Tax. Ranked #1 UK Water Analyst in the Extel institutional survey in the first year of coverage, ranked #1 in Water in the Institutional Investor survey (February 1998), and maintained top-tier rankings throughout the decade—including ranking #1 among the water companies themselves in Extel surveys.
+- **Pre-Flotation Sector Study (July 1989):** Authored UBS Phillips & Drew's pre-flotation sector study ahead of the November 1989 float, mapping pre-privatisation cost and operational structures, the post-flotation regulatory framework, and conceptual mechanics of earnings and valuation under as corporate broking blackout rules barred published forecasts.
+- **RCV Valuation Methodology:** Established equity valuation based on Ian Byatt’s Regulatory Capital Value (RCV) framework, translating regulatory accounting into a standardised equity benchmark for pricing real allowed returns, capex/opex outperformance, and intrinsic value over Historical Cost Accounting (HCA) eranings cash-flow, and dividend-yield metrics.
+- **Corporate Broking & Research Independence:** Led the sector research, institutional investor access, and direct CEO, FD, and board relationships alongside specialist sales that secured UBS's corporate broking mandates for Severn Trent, Welsh Water (Hyder), and Thames Water alongside existing sole client South West Water, while maintaining research independence that cost UBS the Southern Water brokership following critical coverage.
+- **1996 South West Water Takeover Defence:** During competing bids from Severn Trent and Wessex Water, demonstrated via EV/RCV analysis that both offers stood at a discount to RCV despite market focus on superficially attractive accounting cash-flow multiples. As sole broker to South West Water, UBS stepped down temporarily from its joint brokership with Severn Trent to defend South West Water, and was reinstated by Severn Trent after the MMC blocked both bids on comparative competition grounds.
 
-Feb 1989 - 1998
-
-London, United Kingdom
-
-- Sector Coverage and Rankings: Covered the UK water sector at UBS Phillips & Drew from the November 1989 privatisation through Ofwat’s first periodic price review (PR94) and the 1997 Windfall Tax. Ranked #1 UK Water Analyst in the Extel institutional survey in the first year of coverage, ranked #1 in Water in the Institutional Investor survey (February 1998), and maintained top-tier rankings throughout the decade—including ranking #1 among the water companies themselves in Extel surveys.
-- Authored UBS Pre-Flotation Sector Study in July 1989: It mapped pre-privatisation cost and operational structure, post-flotation regulatory framework, and conceptual mechanics of earnings and valuation (produced under corporate-broking blackout rules barring published forecasts ahead of the float).
-- RCV Valuation Methodology: Established equity valuation based on Ian Byatt’s Regulatory Capital Value (RCV) framework, translating regulatory accounting into a standardised equity markets benchmark for pricing real allowed returns, capex/opex outperformance, and intrinsic value over arbitrary Historical Cost Accounting (HCA), cash-flow, and dividend-yield metrics.
-- Corporate Broking & Research Independence: Drove UBS's franchise as the leading corporate broker in UK water—securing mandates for Severn Trent, Welsh Water (Hyder), and Thames Water alongside existing sole client South West Water through direct senior management and board relationships—while maintaining research independence that cost UBS the Southern Water brokership following critical coverage.
-- 1996 South West Water Takeover Defence: During competing bids from Severn Trent and Wessex Water, demonstrated via EV/RCV analysis that both offers stood at a discount to RCV despite market focus on superficially attractive accounting cash-flow multiples. As sole broker to South West Water, UBS stepped down temporarily from its joint brokership with Severn Trent to defend South West Water, and was reinstated by Severn Trent after the MMC blocked both bids on comparative competition grounds.
-
-Skills: Equity Research, Utilities, Regulatory Economics, Financial Modeling
-
-Senior Consultant, Energy, Water and Transport Group
+### Senior Consultant, Energy, Water and Transport Group
 
 Coopers & Lybrand Consulting
 
