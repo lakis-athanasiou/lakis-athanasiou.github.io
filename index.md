@@ -49,15 +49,15 @@ Before entering the City in February 1989, he worked in supply planning and refi
 
 ## Pre-City Memoir (1956–1989)
 
-* **[Before the City (1956–1989)](/memoir/):** Seven autobiographical essays covering early life in New Cross and Wembley, accelerated mathematics at Preston Manor Senior High, Chemistry at University College, Oxford, downstream oil operations at Mobil Oil UK, and international energy consulting at Arthur D. Little and Coopers & Lybrand before entering the City in February 1989.
+* **[Before the City (1956–1989)](/memoir/):** Seven autobiographical essays covering early life in New Cross and Wembley, schooling, Oxford, oil operations, and energy consulting before entering the City in February 1989.
 
 ## Academic Foundation (1970–1979)
 - **University College, Oxford (1975-1979):** Open Scholarship in Chemistry (MA), ranked second across the university in Chemistry Preliminary Examinations, completed a Part II theoretical chemistry thesis under Professor Norman March and earned a Half-Blue in the hammer throw.
-- **Preston Manor Senior High (1970-1975):** Completed A-level and S-level mathematics one to two years ahead of cohort at a Brent state comprehensive, achieving five Grade-A A-Levels (Pure, Applied, and Higher Maths; Physics; Chemistry) and two Grade-1 S-Levels (Applied Maths and Chemistry). Awarded an unconditional offer to Oxford offer prior to the entrance examination, subsequently sitting the optional exam to win an Open Scholarship.
+- **Preston Manor Senior High (1970-1975):** Completed A-level and S-level mathematics one to two years ahead of cohort at a Brent state comprehensive, achieving five Grade-A A-Levels (Pure, Applied, and Higher Maths; Physics; Chemistry) and two Grade-1 S-Levels (Applied Maths and Chemistry). Awarded an unconditional offer to Oxford prior to the entrance examination, subsequently sitting the optional exam to win an Open Scholarship.
 
 ## Pre-City Energy & Consulting Career (1980–1988)
 - **Coopers & Lybrand (1987–1988):** Authored Pakistan national gas pricing policy for a World Bank mission; audited industrial gas pricing during the 1988 British Gas MMC inquiry; advised on restructuring EKO in Greece.
-- **Arthur D. Little (1983–1987):** Member of the London and Cambridge, Mass. team executing European refinery by refinery linear programming (LP) to determine the cost of transitioning to unleaded gasoline for West Germany's Umweltbundesamt (ahead of Council Directive 85/210/EEC). Member of team conducting similar work for transitioning to unleaded gasoline at Aramco refineries for Saudi Arabia's MEPA. Oil, gas and refinery advisory work for Gasunie, Statoil, sovereign oil producers and independent oil companies.
+- **Arthur D. Little (1983–1987):** Member of the London and Cambridge, Mass. team executing European refinery by refinery linear programming (LP) models to determine the cost of transitioning to unleaded gasoline for West Germany's Umweltbundesamt (ahead of Council Directive 85/210/EEC). Member of team conducting similar work for transitioning to unleaded gasoline at Aramco refineries for Saudi Arabia's MEPA. Oil, gas and refinery advisory work for Gasunie, Statoil, sovereign oil producers and independent oil companies.
 - **Mobil Oil UK (1980–1983):** Rotated across refinery scheduling at Coryton (covering fuels around FCC commissioning and North Sea Beryl lubes trials), supply operations, and bulk product location exchanges.
 
 ## Sector-Wide Analytical Contributions
