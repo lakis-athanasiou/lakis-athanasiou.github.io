@@ -69,7 +69,7 @@ Before entering the City in February 1989, he worked in supply planning and refi
 
 ## Experience & Education
 
-###Equity Research Analyst, UK Utilities
+### Equity Research Analyst, UK Utilities
 
 **Agency Partners LLP** | 2013 - Present | London, United Kingdom
 
@@ -77,7 +77,7 @@ Before entering the City in February 1989, he worked in supply planning and refi
 - **Regulatory Resets & Balance-Sheet Stress Analysis:** Covered successive Ofwat and Ofgem regulatory price-control reviews, applying RoRE for dividend capability assessment, Moody's and S&P credit metric frameworks, and index linked debt models to evaluate allowed returns, capital structure sustainability, and balance sheet stress across leveraged UK utilities.
 - **Commodity Price Assessments & Upstream Modelling:** Built bottom up models of GB electricity markets (incorporating generation merit order stacks, UK ETS carbon, renewables, interconnectors, and policy/subsidy schemes) alongside global gas supply and demand balances (existing and new LNG and pipeline capacity) to explain forward curve interactions, UK wholesale power prices, and generator earnings. Complemented this with bottom up, field by field production and cost modelling of mature E&P portfolios, alongside UK retail energy tariff cap projections..
 
-###Independent Utilities & Regulatory Consultant
+### Independent Utilities & Regulatory Consultant
 
 **Independent Consultant** | 2011 - 2013 | London, United Kingdom
 
