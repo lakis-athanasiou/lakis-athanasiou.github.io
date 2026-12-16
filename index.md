@@ -139,14 +139,14 @@ Rotations included:
 ### University College, Oxford (1975 - 1979)
 **Chemistry MA**<br>
 **Activities and societies:**  Oxford University Athletic Club (Half-Blue, Hammer Throw); Univ Players.<br>
-**University College (Open Scholar)**
+**University College Open Scholar**
 - Ranked 2nd across the University in Chemistry Preliminary Examinations.
 - Part II thesis in the Theoretical Chemistry Laboratory under Professor Norman March: Electronic Structure of Transition Metal Ions in Highly Conducting Media.
 
 ### Preston Manor Senior High (1970 - 1975)
 **5 A-Levels (Grade A) & 2 S-Levels (Grade 1):** Pure, Applied & Higher Maths, Physics, Chemistry<br>
 **Activities and societies:** Captain, School 2nd XI Football; Athletics, Hammer Throw (inspired by finding 1958 British Empire and Commonwealth Games gold medallist and school alumnus Mike Ellis's old hammer in the gym cupboard).<br>
-Brent state comprehensive school attended ages 13 to 18 (University of London School Examinations Board).<br>
+**Brent state comprehensive school** attended ages 13 to 18 (University of London School Examinations Board).<br>
 Completed entire A-level and S-level mathematics sequence one to two years ahead of standard cohort:
 - 1973 (Age 16, Fifth Form): A-Level Pure Mathematics (Grade A).
 - 1974 (Age 17, Lower Sixth): A-Level Applied Mathematics (Grade A), A-Level Higher Mathematics (Grade A), S-Level Applied Mathematics (Grade 1). Higher Mathematics was a specialist third mathematics A-level taken beyond separate Pure Mathematics and Applied Mathematics A-levels, examining undergraduate-level analysis and mechanics at S-level standard.
