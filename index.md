@@ -95,7 +95,7 @@ Before entering the City in February 1989, he worked in supply planning and refi
 - **Capital Structure & Credit Integrated Valuation:** Broadened analytical scope in regulated utilities to address the post-2000 shift toward balance sheet leverage, integrating credit rating agency frameworks (Moody's, S&P) and debt investor perspectives directly into equity valuation models, also seeking to parametrise the metrics to show what were the drivers.
 
 ### Career break
-- **Personal goal pursuit** | 2000 - 2005 | London, United Kingdom
+- **Personal goal pursuit** | 2000 - 2005 | London, United Kingdom<br>
 Took a planned five-year sabbatical following Commerzbank's exit from global cash equities before returning to institutional equity research in 2005.
 
 ### Global Head of Utilities Equity Research & Specialist Sales
