@@ -137,8 +137,8 @@ Rotations included:
 - **Supply Operations:** Managed day-to-day scheduling of refinery imports, outputs, and third party product liftings from London HQ, coordinating in-month Saudi Arabian and North Sea Beryl crude deliveries directly with Mobil’s New York central S&D department.
 
 ### University College, Oxford
-**Chemistry MA** | 1975 - 1979
-**Activities and societies:**  Oxford University Athletic Club (Half-Blue, Hammer Throw); Univ Players.
+**Chemistry MA** | 1975 - 1979<br>
+**Activities and societies:**  Oxford University Athletic Club (Half-Blue, Hammer Throw); Univ Players.<br>
 **University College (Open Scholar)**
 - Ranked 2nd across the University in Chemistry Preliminary Examinations.
 - Part II thesis in the Theoretical Chemistry Laboratory under Professor Norman March: Electronic Structure of Transition Metal Ions in Highly Conducting Media.
