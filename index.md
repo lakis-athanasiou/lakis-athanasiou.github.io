@@ -136,17 +136,18 @@ Rotations included:
 - **Refinery Scheduling & Logistics (Coryton Refinery):** Fuels ("Black and White") Scheduler (distinct from the lube base oil train), covering fuel oils and gasolines/kerosene/gas oil around Coryton’s newly commissioned Fluid Catalytic Cracking (FCC) unit and early North Sea Beryl crude oil for lubes trials alongside Saudi crude. Issued daily orders for crude runs, unit feeds, tankage allocation, and physical blending, and programmed downstream send-out via marine shipping, rail, and the United Kingdom Oil Pipeline (UKOP).
 - **Supply Operations:** Managed day-to-day scheduling of refinery imports, outputs, and third party product liftings from London HQ, coordinating in-month Saudi Arabian and North Sea Beryl crude deliveries directly with Mobil’s New York central S&D department.
 
-### University College, Oxford
-**Chemistry MA** | 1975 - 1979<br>
+### University College, Oxford (1975 - 1979)
+**Chemistry MA**<br>
 **Activities and societies:**  Oxford University Athletic Club (Half-Blue, Hammer Throw); Univ Players.<br>
 **University College (Open Scholar)**
 - Ranked 2nd across the University in Chemistry Preliminary Examinations.
 - Part II thesis in the Theoretical Chemistry Laboratory under Professor Norman March: Electronic Structure of Transition Metal Ions in Highly Conducting Media.
 
-### Preston Manor Senior High
-**5 A-Levels (Grade A) & 2 S-Levels (Grade 1):** Pure, Applied & Higher Maths, Physics, Chemistry | 1970 - 1975
-**Activities and societies:** Captain, School 2nd XI Football; Athletics, Hammer Throw (inspired by finding 1958 British Empire and Commonwealth Games gold medallist and school alumnus Mike Ellis's old hammer in the gym cupboard).
-Brent state comprehensive school attended ages 13 to 18 (University of London School Examinations Board). Completed entire A-level and S-level mathematics sequence one to two years ahead of standard cohort:
+### Preston Manor Senior High (1970 - 1975)
+**5 A-Levels (Grade A) & 2 S-Levels (Grade 1):** Pure, Applied & Higher Maths, Physics, Chemistry<br>
+**Activities and societies:** Captain, School 2nd XI Football; Athletics, Hammer Throw (inspired by finding 1958 British Empire and Commonwealth Games gold medallist and school alumnus Mike Ellis's old hammer in the gym cupboard).<br>
+Brent state comprehensive school attended ages 13 to 18 (University of London School Examinations Board).<br>
+Completed entire A-level and S-level mathematics sequence one to two years ahead of standard cohort:
 - 1973 (Age 16, Fifth Form): A-Level Pure Mathematics (Grade A).
 - 1974 (Age 17, Lower Sixth): A-Level Applied Mathematics (Grade A), A-Level Higher Mathematics (Grade A), S-Level Applied Mathematics (Grade 1). Higher Mathematics was a specialist third mathematics A-level taken beyond separate Pure Mathematics and Applied Mathematics A-levels, examining undergraduate-level analysis and mechanics at S-level standard.
 - 1974 (Upper Sixth): Awarded an unconditional offer to read Chemistry at University College, Oxford prior to the entrance examination; voluntarily sat the November 1974 entrance examination anyway and won an Open Scholarship.
