@@ -69,33 +69,21 @@ Before entering the City in February 1989, he worked in supply planning and refi
 
 ## Experience & Education
 
-Equity Research Analyst — UK Utilities
+###Equity Research Analyst, UK Utilities
 
-Agency Partners LLP
+**Agency Partners LLP** | 2013 - Present | London, United Kingdom
 
-2013 - Present
+- **Conflict-Free Equity Research:** UK utilities analyst at an independent institutional research partnership, authoring research reports and delivering presentations to fund managers across listed UK regulated water companies, regulated energy transmission and distribution networks, integrated energy utilities, thermal/biomass power generators, and E&P (National Grid, SSE, Pennon, Severn Trent, United Utilities, Centrica, Drax).
+- **Regulatory Resets & Balance-Sheet Stress Analysis:** Covered successive Ofwat and Ofgem regulatory price-control reviews, applying RoRE for dividend capability assessment, Moody's and S&P credit metric frameworks, and index linked debt models to evaluate allowed returns, capital structure sustainability, and balance sheet stress across leveraged UK utilities.
+- **Commodity Price Assessments & Upstream Modelling:** Built bottom up models of GB electricity markets (incorporating generation merit order stacks, UK ETS carbon, renewables, interconnectors, and policy/subsidy schemes) alongside global gas supply and demand balances (existing and new LNG and pipeline capacity) to explain forward curve interactions, UK wholesale power prices, and generator earnings. Complemented this with bottom up, field by field production and cost modelling of mature E&P portfolios, alongside UK retail energy tariff cap projections..
 
-London, United Kingdom
+###Independent Utilities & Regulatory Consultant
 
-- Conflict-Free Equity Research: UK utilities analyst at an independent institutional research partnership, authoring research reports and delivering presentations to fund managers across listed UK regulated water companies, regulated energy transmission and distribution networks, integrated energy utilities, thermal/biomass power generators, and E&P (National Grid, SSE, Pennon, Severn Trent, United Utilities, Centrica, Drax).
-- Regulatory Resets & Balance-Sheet Stress Analysis: Covered successive Ofwat and Ofgem regulatory price-control reviews, applying RoRE for dividend capability assessment, rating-agency credit-metric (Moody’s/S&P), and index-linked debt models to evaluate allowed returns, capital structure sustainability, and balance-sheet stress across leveraged UK utilities.
-- Commodity Price Assessments & Upstream Modelling: Bottom up modelling of GB electricity markets—incorporating generation merit-order stacks, UK ETS carbon, renewables, interconnectors, and policy/subsidy schemes—alongside global gas supply-demand balances (existing and new LNG and pipeline capacity) to explain global forward curve interactions, UK wholesale power prices, and generator earnings, complemented by bottom-up, field-by-field production and cost modelling of mature E&P portfolios, alongside UK retail energy tariff cap projections.
+**Independent Consultant** | 2011 - 2013 | London, United Kingdom
 
-Skills: Equity Research, Utilities, Financial Modeling, Credit Analysis, Energy Markets
-
-Independent Utilities & Regulatory Consultant
-
-Independent Consultant
-
-2011 - 2013
-
-London, United Kingdom
-
-- Sovereign Infrastructure Lending Advisory (EIB): Stepped back from full-time sell-side research following Investec’s acquisition of Evolution Securities to accept selective specialist regulatory modelling mandates for the European Investment Bank (EIB) ahead of major UK infrastructure lending facilities.
-- Dynamic Ofgem RIIO-T1 Transmission Price-Control Modelling (National Grid): Built a recursive, year-by-year regulatory financial model replicating Ofgem’s RIIO-T1 Price Control Financial Model (PCFM) and Annual Iteration Process (MOD adjustments) for National Grid’s UK electricity and gas transmission networks—simulating dynamic revenue recalculations across multi-year stress scenarios to generate credit metrics aligned with Moody’s and S&P rating frameworks.
-- Unified Ofwat PR14 Sector Modelling (All 10 WaSCs): Subsequently modelled all 10 UK water and sewerage companies (WaSCs) under Ofwat’s PR14 methodology for EIB credit-metric and lending analysis—consolidating the full functionality of Ofwat’s multi-workbook-per-company model suite into a single unified Excel workbook.
-
-Skills: Regulatory Economics, Financial Modeling, Credit Analysis, Utilities
+- **Sovereign Infrastructure Lending Advisory (EIB):** Stepped back from full-time sell-side research following Investec’s acquisition of Evolution Securities to accept regulatory modelling mandates for the European Investment Bank (EIB) ahead of major UK infrastructure lending facilities.
+- **Dynamic Ofgem RIIO-T1 Transmission Price-Control Modelling (National Grid):** Built recursive regulatory and IFRS models precisely replicating Ofgem's RIIO Price Control Financial Model (PCFM), Annual Iteration Process, and totex incentive mechanisms across National Grid Electricity Transmission (NGET) and National Grid Gas (NGG, covering gas transmission, all four gas distribution networks, and regulated gas metering). Simulated multi year macroeconomic, operational, and Competition Commission cost of equity stress scenarios through RIIO-1 and into RIIO-2 to test PMICR and FFO/Debt credit metrics under Moody's and S&P frameworks.
+- **Unified Ofwat PR14 Sector Modelling (All 10 WaSCs):** Modelled all 10 UK water and sewerage companies (WaSCs) under Ofwat’s PR14 methodology for EIB credit-metric and lending analysis—consolidating the full functionality of Ofwat’s multi-workbook-per-company model suite into a single unified Excel workbook.
 
 Equity Research Analyst — UK Utilities
 
