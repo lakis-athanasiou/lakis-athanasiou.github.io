@@ -105,10 +105,6 @@ Took a planned five-year sabbatical following Commerzbank's exit from global cas
 - **Institutional Rankings:** Achieved a high Extel ranking with the newly established European utilities research team, that came across from UBS with me, before Commerzbank closed its cash equities business.
 - **Global Expansion & Strategic Retrenchment:** Initiated recruitment to expand utilities research coverage into Russia and Japan prior to Commerzbank's exit from global cash equities.
 
-- **Global Research Franchise Build:** Recruited, built, and led a global utilities equity research franchise across London, Continental Europe, the United States, and Latin America during Commerzbank Securities' build-out in cash equities.
-- **Institutional Specialist Sales:** Acted concurrently as specialist utilities sales to UK and European institutional fund managers.
-- **Institutional Rankings:** Achieved a high Extel ranking with the newly established European utilities research team, which came across from UBS with me, before Commerzbank closed its cash equities business.
-- **Global Expansion & Strategic Retrenchment:** Initiated recruitment to expand utilities research coverage into Russia and Japan prior to Commerzbank's exit from global cash equities.
 
 ### UK Water Equity Research Analyst
 **
