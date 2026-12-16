@@ -8,7 +8,7 @@ title: "2. A levels and Entry to Oxford (1972–1975) | Lakis Athanasiou"
 
 # 2. A levels and Entry to Oxford (1972–1975)
 
-## Understanding Everything and Lethal Slide Tackles (1972–1974)
+## Understanding Everything and Slide Tackles (1972–1974)
 
 In summer 1972, I took the old A-level Pure Mathematics textbook my teacher had handed me at the end of fourth form and worked through the book over the holidays. We went on holiday to Cornwall, my parents, sister, and me. I remember a rainy day. I just sat in a corner of a cheap bed and breakfast hallway, with the landlady trying to get me to move as she wanted to vacuum and me not budging, just wanting to read the book. And joy! No bloody hateful arithmetic (adding ¾lb to 10oz – who gives a damn!), or finicky use of log books or slide rules.
 I worked through the problem sets at the end of every chapter to make sure I had nailed the material before moving on. The real thrill was looking ahead at the final page of a chapter, understanding none of it, and knowing with complete certainty that in a few days once I worked through the pages in between, everything would click into place. It felt like the real world opening up, like I could understand everything once I got to the end.
