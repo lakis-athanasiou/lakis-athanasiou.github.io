@@ -98,23 +98,15 @@ Before entering the City in February 1989, he worked in supply planning and refi
 - **Career break** | 2000 - 2005 | London, United Kingdom
 Took a planned five-year sabbatical following Commerzbank's exit from global cash equities before returning to institutional equity research in 2005.
 
-Global Head of Utilities Equity Research & Specialist Sales
+### Global Head of Utilities Equity Research & Specialist Sales
+**Commerzbank Securities** | 1998 - 2000 | London, United Kingdom
+- **Global Research Franchise Build:** Recruited, built, and led a global utilities equity research franchise across London, Continental Europe, the United States, and Latin America during Commerzbank Securities’ build-out in cash equities.
+- **Institutional Specialist Sales:** Acted concurrently as specialist utilities sales to UK and European institutional fund managers.
+- **Institutional Rankings:** Built the European utilities research team from scratch, ranking in the European Extel survey before Commerzbank closed its cash equities business.
+- **Global Expansion & Strategic Retrenchment:** Initiated recruitment to expand utilities research coverage into Russia and Japan prior to Commerzbank's exit from global cash equities.
 
-Commerzbank Securities
-
-1998 – 2000
-
-London, United Kingdom
-
-- Global Research Franchise Build: Recruited, built, and led a global utilities equity research franchise across London, Continental Europe, the United States, and Latin America during Commerzbank Securities’ major global equities expansion.
-- Institutional Specialist Sales: Acted concurrently as specialist utilities sales to UK and European institutional fund managers, leveraging established sector standing to open key institutional accounts.
-- Institutional Rankings: Achieved rapid buy-side traction, with the newly built European utilities research team earning top-tier rankings in the Extel survey.
-- Global Expansion & Strategic Retrenchment: Initiated recruitment to expand utilities research coverage into Russia and Japan prior to Commerzbank Securities’ strategic retreat from global cash equities.
-
-Skills: Team Leadership, Institutional Sales, Utilities
-
-UK Water Equity Research Analyst
-
+### UK Water Equity Research Analyst
+**
 UBS
 
 Feb 1989 - 1998
