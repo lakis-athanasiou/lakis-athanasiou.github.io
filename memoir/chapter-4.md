@@ -8,7 +8,7 @@ title: "4. Finding a Job (1979–1980) | Lakis Athanasiou"
 
 # 4. Finding a Job (1979–1980)
 
-## A Religious Interlude and the Milk Round (H2 1979)
+## A Religious Interlude and the Milk Round (Summer/Autumn 1979)
 
 After graduating in 1979, I decided to take a year out before starting work. I spent four months in Cyprus, based in Limassol with an uncle and aunt who were both teachers, while spending much of my time with another, more eccentric uncle, only ten years my senior, who taught in a village high in the Troodos mountains (Πεδουλάς). One afternoon, my eccentric uncle, a colleague of his, and I went to visit a fellow teacher who was also a monk at Kykkos Monastery, which is the richest and most influential monastery in Cyprus. An attendant led us down an austere stone corridor to his cell door, which was so low we had to duck our heads to step inside. I was fully expecting bare stone floors and a wooden bench. Instead, the door opened into a vast, richly carpeted room, furnished with deep sofas, armchairs, and a polished marble coffee table. The Pater rang a small bell, a servant appeared to take our drinks order, and I was served a glass of κόκκινη ζιβανία, the monastery's famous red cinnamon spiced spirit. I decided on the spot that this was how religion ought to be run; I nearly converted and took vows there and then.
 
