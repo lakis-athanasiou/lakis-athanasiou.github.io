@@ -51,23 +51,25 @@ Before entering the City in February 1989, he worked in supply planning and refi
 
 * **[Before the City (1956 – 1989)](/memoir/):** Seven autobiographical essays covering early life in New Cross and Wembley, schooling, Oxford, oil operations, and energy consulting before entering the City in February 1989.
 
-## Academic Foundation (1970 – 1979)
+## Experience & Education Summary
+
+### Academic Foundation (1970 – 1979)
 - **University College, Oxford (1975 - 1979):** Open Scholarship in Chemistry (MA), ranked second across the university in Chemistry Preliminary Examinations, completed a Part II theoretical chemistry thesis under Professor Norman March and earned a Half-Blue in the hammer throw.
 - **Preston Manor Senior High (1970 - 1975):** Completed A-level and S-level mathematics one to two years ahead of cohort at a Brent state comprehensive, achieving five Grade-A A-Levels (Pure, Applied, and Higher Maths; Physics; Chemistry) and two Grade-1 S-Levels (Applied Maths and Chemistry). Awarded an unconditional offer to Oxford prior to the entrance examination, subsequently sitting the optional exam to win an Open Scholarship.
 
-## Pre-City Energy & Consulting Career (1980 – 1988)
+### Pre-City Energy & Consulting Career (1980 – 1988)
 - **Coopers & Lybrand (1987 – 1988):** Authored Pakistan national gas pricing policy for a World Bank mission; audited industrial gas pricing during the 1988 British Gas MMC inquiry; advised on restructuring EKO in Greece.
 - **Arthur D. Little (1983 – 1987):** Member of the London and Cambridge, Mass. team executing European refinery by refinery linear programming (LP) models to determine the cost of transitioning to unleaded gasoline for West Germany's Umweltbundesamt (ahead of Council Directive 85/210/EEC). Member of team conducting similar work for transitioning to unleaded gasoline at Aramco refineries for Saudi Arabia's MEPA. Oil, gas and refinery advisory work for Gasunie, Statoil, sovereign oil producers and independent oil companies.
 - **Mobil Oil UK (1980 – 1983):** Rotated across refinery scheduling at Coryton (covering fuels around FCC commissioning and North Sea Beryl lubes trials), supply operations, and bulk product location exchanges.
 
-## Sector-Wide Analytical Contributions
+### Sector-Wide Analytical Contributions
 - **EV/RCV Valuation Framework (1989 – 1990s):** At UBS Phillips & Drew following the November 1989 water privatisation, translated Ian Byatt's Regulatory Capital Value (RCV) construct through the 1992–1994 PR94 review into the standard EV/RCV equity valuation benchmark, replacing distorted Historical Cost Accounting (HCA) earnings and dividend yield metrics. Applied the framework across the 1996 South West Water takeover defence and the 1997 Windfall Tax.
 - **RoRE & Dividend-Capability Decomposition (2008):** Developed a cash flow decomposition (Yield = Dividend / [RCV(1 - G)] = [(Return - G * CoD)/(1 - G)] - g + [dG / (1 - G)]) to parametrise utility models and isolate the three drivers of sustainable equity distributions (definitions below). Introduced during the 2008 credit crisis to test whether utility dividends were self funding or debt financed.
 - **Credit-Integrated Equity & Index-Linked Debt Modelling (2000s–Present):** Following the post 2000 shift toward leveraged utility balance sheets, integrated Moody's and S&P credit rating frameworks and index linked debt accretion directly into equity valuation and regulatory stress testing models, including Ofgem RIIO-T1 and Ofwat PR14 modelling for the European Investment Bank.
 - **Corporate Broking & M&A Defence (1989 - 1998):** Built UBS Phillips & Drew's corporate broking franchise across UK water utilities, securing mandates for Severn Trent, Welsh Water (Hyder), and Thames Water alongside existing client South West Water while maintaining research independence that cost UBS the Southern Water brokership after critical coverage. UBS stepped back temporarily from Severn Trent to defend South West Water against 1996 takeover bids from Severn Trent and Wessex Water, with defence using EV/RCV analysis; the MMC blocked both bids and Severn Trent subsequently reinstated UBS.
 - **Institutional Rankings & Global Franchise Leadership (1989 – 2000):** Ranked #1 UK Water Analyst in Extel (and #1 among the water companies themselves) and #1 in Institutional Investor (February 1998), before building and leading Commerzbank Securities’ global utilities equity research and specialist sales franchise across the UK, Europe, the United States, and Latin America.
 
-## Experience & Education
+## Experience & Education Chronology
 
 ### Equity Research Analyst, UK Utilities
 **Agency Partners LLP** | 2013 - Present | London, United Kingdom
