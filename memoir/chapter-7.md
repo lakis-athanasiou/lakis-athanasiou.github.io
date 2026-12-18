@@ -1,14 +1,14 @@
 ---
-title: "7. Coopers & Lybrand, Morgan Grenfell, and the Pivot to the City (1987–1989) | Lakis Athanasiou"
+title: "7. An Interlude and Coopers & Lybrand (Feb 1987–Nov 1989) | Lakis Athanasiou"
 ---
 
 [← Previous Chapter](/memoir/chapter-6) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-8)
 
 ---
 
-# 7. Coopers & Lybrand, Morgan Grenfell, and the Pivot to the City (1987–1989)
+# 7. An Interlude and Coopers & Lybrand (Feb 1987–Nov 1989)
 
-## Panama Hats and Patronage (Early 1987)
+## Panama Hats and Patronage (Feb 1987)
 
 A brief interlude after leaving Arthur D. Little. I took two weeks off to travel, spending a week in Cyprus. Staying in decent hotels this time. Followed by a few days sightseeing in Rome and Athens. It turned out to be the last time I ever visited the island. By then, my standard off-duty dress was a dark blazer, white trousers, shirt and tie, a Panama hat, and a decorative cane, paired with the thick, bushy beard I had worn since Oxford (in the office, it was a three-piece pinstripe suit). It was not a costume; it was how I dressed now.
 
@@ -18,7 +18,7 @@ I only figured it out later. Inside the company, the foreign CEO met the ministe
 
 Later that week, I took an aunt of mine, whom I was genuinely very fond of, despite a touch of Nicosia social snobbery (she and her husband were both teachers, and he was headmaster of a prestigious school), to the Nicosia Hilton for afternoon tea, then the ultimate address on the island. They had always tended to look down on the UK resident branch of the family. As we walked past a table of three ladies, one of them stood and greeted me warmly; it was the Mobil CEO's wife, whom I had met when we went back to their house after lunch. Once we sat down, my aunt leaned over and asked how on earth I knew her. She had immediately recognised the other women at the table as the wife of the Hilton manager and the wife of a government minister. I shouldn’t have, but I quite enjoyed that.
 
-## Marking Time (1987–1988)
+## Marking Time (Feb 1987–Nov 1988)
 
 After four years at Arthur D. Little, I moved to the Energy, Water and Transport Group at Coopers & Lybrand Consulting in early 1987, which was then looking to expand its oil and gas consulting practice. Unlike Arthur D. Little, where I had absorbed new analytical methods constantly, my two years at Coopers & Lybrand felt more like applying what I already knew. Almost marking time. Though three assignments stood out.
 
