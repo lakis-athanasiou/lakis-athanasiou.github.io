@@ -17,6 +17,7 @@ A CV gives dates and job titles, not much else. These seven short essays cover t
 5. **[Mobil Oil UK: Coryton Refinery and Petroleum Alley (1980–1983)](/memoir/chapter-5)**
 6. **[Arthur D. Little: Oil and Gas Consulting (1983–1987)](/memoir/chapter-6)**
 7. **[Coopers & Lybrand, Morgan Grenfell, and the Pivot to the City (1987–1989)](/memoir/chapter-7)**
+8. **[Coopers & Lybrand, Morgan Grenfell, and the Pivot to the City (1987–1989)](/memoir/chapter-7)**
 
 ---
 
