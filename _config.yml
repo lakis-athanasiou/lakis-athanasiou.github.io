@@ -16,7 +16,11 @@ defaults:
       path: "google2ddd794c8e2079fc.html"
     values:
       sitemap: false
- - scope:
+   - scope:
       path: "memoir"
     values:
       permalink: /memoir/:basename
+  - scope:
+      path: "memoir/index.md"
+    values:
+      permalink: /memoir/
