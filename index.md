@@ -62,7 +62,14 @@ Before entering the City in February 1989, he worked in supply planning and refi
 
 ## Pre-City Memoir (1956 – 1989)
 
-* **[Before the City (1956 – 1989)](/memoir/):** Seven autobiographical essays covering early life in New Cross and Wembley, schooling, Oxford, oil operations, and energy consulting before entering the City in February 1989.
+* **[Before the City (1956 – 1989)](/memoir/):** Seven autobiographical essays covering early life in London, Oxford University, oil operations, and energy consulting before entering the City in February 1989:
+  * **[Chapter 1: New Cross to Preston Manor (1956–1972)](/memoir/chapter-1)** — Early London schooling, state comprehensive acceleration, and early mathematics.
+  * **[Chapter 2: A-Levels and Entry to Oxford (1972–1975)](/memoir/chapter-2)** — Self-taught mathematics A-levels and winning an unconditional Open Scholarship to University College, Oxford.
+  * **[Chapter 3: Oxford University (1975–1979)](/memoir/chapter-3)** — Theoretical chemistry under Norman March, athletics Half-Blue, and university life.
+  * **[Chapter 4: Finding a Job (1979–1980)](/memoir/chapter-4)** — Post-Oxford graduate recruitment and joining Mobil Oil UK.
+  * **[Chapter 5: Mobil Oil UK (1980–1983)](/memoir/chapter-5)** — Coryton refinery scheduling, fluid catalytic cracking, and multi-leg oil swaps.
+  * **[Chapter 6: Arthur D. Little (1983–1987)](/memoir/chapter-6)** — European and Saudi unleaded petrol linear programming, gas economics, and Minto Pyramid training.
+  * **[Chapter 7: Coopers & Lybrand, Morgan Grenfell, and the City (1987–1989)](/memoir/chapter-7)** — World Bank Pakistan gas tariffs, the 1988 British Gas MMC inquiry, and entering UK utilities equity research.
 
 ## Experience & Education Summary
 
