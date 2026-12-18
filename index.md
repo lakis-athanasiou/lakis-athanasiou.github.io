@@ -69,8 +69,8 @@ Before entering the City in February 1989, he worked in supply planning and refi
   * **[Chapter 4: Finding a Job (1979–1980)](/memoir/chapter-4)** (`lakis-athanasiou.github.io/memoir/chapter-4/`) — Post-Oxford graduate recruitment and joining Mobil Oil UK.
   * **[Chapter 5: Mobil Oil UK (1980–1983)](/memoir/chapter-5)** (`lakis-athanasiou.github.io/memoir/chapter-5/`) — Coryton refinery scheduling, fluid catalytic cracking, and multi-leg oil swaps.
   * **[Chapter 6: Arthur D. Little (1983–1987)](/memoir/chapter-6)** (`lakis-athanasiou.github.io/memoir/chapter-6/`) — European and Saudi unleaded petrol linear programming, gas economics, and Minto Pyramid training.
-  * **[Chapter 7: Coopers & Lybrand, Morgan Grenfell, and the City (1987–1989)](/memoir/chapter-7)** (`lakis-athanasiou.github.io/memoir/chapter-7/`) — World Bank Pakistan gas tariffs, the 1988 British Gas MMC inquiry, and entering UK utilities equity research.
-  * **[Chapter 8: Coopers & Lybrand, Morgan Grenfell, and the City (1987–1989)](/memoir/chapter-8)** (`lakis-athanasiou.github.io/memoir/chapter-8/`) — World Bank Pakistan gas tariffs, the 1988 British Gas MMC inquiry, and entering UK utilities equity research.
+  * **[Chapter 7: An Interlude and Coopers & Lybrand (Feb 1987–Nov 1988)](/memoir/chapter-7)** (`lakis-athanasiou.github.io/memoir/chapter-7/`) — Interlude, World Bank Pakistan gas tariffs, the 1988 British Gas MMC inquiry, EKO.
+  * **[Chapter 8: Pivot to the City - Morgan Grenfell and Redundancy (Nov 1988–Feb 1989)](/memoir/chapter-8)** (`lakis-athanasiou.github.io/memoir/chapter-8/`) — Boxes ticked, entering the City.
 
 ## Experience & Education Summary
 
