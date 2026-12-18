@@ -39,6 +39,17 @@ title: "UK Utilities Equity Research Analyst"
 }
 </script>
 
+<style>
+  .main-content h2, h2 {
+    font-family: "Georgia", "Times New Roman", serif;
+    color: #b91c1c;
+  }
+  .main-content h3, h3 {
+    font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #155799;
+  }
+</style>
+
 <p><strong>UK Utilities Equity Research Analyst | Agency Partners LLP | Regulated Capital Value (RCV), RoRE & Regulatory Credit Modelling | Ofwat & Ofgem Water and Energy Infrastructure</strong> (<a href="https://www.linkedin.com/in/lakis-athanasiou/" rel="me">LinkedIn</a> | <a href="https://github.com/lakis-athanasiou/" rel="me">GitHub</a>)</p>
 
 ## Career Overview
