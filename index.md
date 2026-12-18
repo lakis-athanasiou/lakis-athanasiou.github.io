@@ -42,13 +42,13 @@ title: "UK Utilities Equity Research Analyst"
 <style>
   .markdown-body h2, h2 {
     font-family: "Georgia", "Times New Roman", serif !important;
-    color: #7c2d12 !important; /* Deep warm burgundy/rust — pairs cleanly with blue */
+    color: #1e3a8a !important;
     border-bottom: 1px solid #e5e7eb !important;
     padding-bottom: 0.3em !important;
   }
   .markdown-body h3, h3 {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif !important;
-    color: #374151 !important; /* Soft slate-charcoal so h2 clearly leads */
+    color: #374151 !important;
   }
 </style>
 
