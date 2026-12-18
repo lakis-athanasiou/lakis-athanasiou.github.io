@@ -34,7 +34,7 @@ Other assignments followed across Europe and Africa: European country inter-fuel
 
 One assignment was slightly different, a one week tour, meeting West German lube blenders to discuss naphthenic base oils (produced from Venezuelan crudes, working for PDVSA or maybe an affiliate), in the company of an independent "grey-hair" specialist consultant we had hired for the job. I remember because of the Spargelfest. We were hosted by Fuchs, I think, in Schwetzingen,  served white asparagus on huge wooden platters, on 3rd May 1986. The date stayed in my head as it was only one week after Chernobyl. Luckily the spargel was white! 
 
-Another very important thing I learned was how to structure a presentation and how to write a report properly, at an in house workshop on the Minto Pyramid Principle. And always, always support a premise with three facts or concepts. This stayed with me for life.
+Another very important thing I learned was how to structure a presentation and how to write a report properly, at an in house workshop on the Minto Pyramid Principle. And always, always support a premise with three facts or concepts. This stayed with me for life. Structuring delivery may sound trivial, but it was foundational/invaluable, one of the two anyway.
 
 Looking back, I learned more about how to structure and analyse complex industrial systems in four years at Arthur D. Little than in any other job I ever held. It also confirmed everything I had suspected back in 1980: sitting across the table as an external specialist advising senior managers and directors, armed with good numbers, suited my wiring completely. The pay was pedestrian, though, and by 1987 I was ready to move on. 
 
