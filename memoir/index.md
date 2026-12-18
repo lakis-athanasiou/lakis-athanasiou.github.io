@@ -4,7 +4,7 @@ title: "Before the City (1956–1989) | Lakis Athanasiou"
 
 # Before the City (1956–1989)
 
-A CV gives dates and job titles, not much else. These seven short essays cover the stretch before I landed in the City in February 1989: schooling, Oxford, oil operations, consulting, and the lucky breaks along the way.
+A CV gives dates and job titles, not much else. These eight short essays cover the stretch before I landed in the City in February 1989: schooling, Oxford, oil operations, consulting, and the lucky breaks along the way.
 
 ---
 
