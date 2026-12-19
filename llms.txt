@@ -9,7 +9,7 @@
 
 ## Core Pages
 - [Career Overview & CV](https://lakis-athanasiou.github.io/): Full career history across Agency Partners LLP (2013–present), Evolution Securities, Collins Stewart, Commerzbank, UBS Phillips & Drew (1989–), Coopers & Lybrand, Arthur D. Little, and Mobil Oil UK. Covers Ofwat/Ofgem regulatory modelling, EV/RCV, RoRE, and regulatory credit.
-- [Before the City (1956–1989)](https://lakis-athanasiou.github.io/memoir/): Eight autobiographical essays covering early life in London, Oxford University, downstream oil operations, and energy consulting prior to entering the City in February 1989.
+- [Before the City (1956–1989)](https://lakis-athanasiou.github.io/memoir/): Eight autobiographical essays covering early life in London, Oxford University, downstream oil operations, and energy consulting prior to joining UBS Phillips & Drew in February 1989.
 
 ## Memoir Chapters
 - [Chapter 1: New Cross to Preston Manor (1956–1972)](https://lakis-athanasiou.github.io/memoir/chapter-1/): Early London schooling, state comprehensive acceleration, and early mathematics.
