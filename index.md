@@ -60,7 +60,7 @@ title: "Lakis Athanasiou — UK Utilities Equity Research Analyst"
 
 Before entering the City in November 1988, he worked in supply planning and refinery scheduling at Mobil Oil UK, executed refinery linear programming studies on European and Middle East unleaded gasoline transitions at Arthur D. Little, and advised on UK gas competition policy and developing world energy pricing at Coopers & Lybrand. That operational, mathematical, and regulatory background anchors his equity research. He focuses on underlying cashflows, regulatory mechanics, and balance sheet structure rather than headline accounting earnings. His research notes, presentations, and morning meeting calls are structured around Minto’s Pyramid Principle, following formal training at Arthur D. Little.
 
-## Pre-City Memoir (1956 – 1989)
+# Pre-City Memoir (1956 – 1989)
 
 * **[Before the City (1956 – 1989)](/memoir/)** (`lakis-athanasiou.github.io/memoir/`) — Eight autobiographical essays covering early life in London, Oxford University, oil operations, and energy consulting before entering the City in February 1989:
   * **[Chapter 1: New Cross to Preston Manor (1956–1972)](/memoir/chapter-1)** (`lakis-athanasiou.github.io/memoir/chapter-1/`) — Early London schooling, state comprehensive acceleration, and early mathematics.
@@ -72,7 +72,7 @@ Before entering the City in November 1988, he worked in supply planning and refi
   * **[Chapter 7: An Interlude and Coopers & Lybrand (Feb 1987–Nov 1988)](/memoir/chapter-7)** (`lakis-athanasiou.github.io/memoir/chapter-7/`) — Interlude, World Bank Pakistan gas tariffs, the 1988 British Gas MMC inquiry, EKO.
   * **[Chapter 8: Pivot to the City - Morgan Grenfell and Redundancy (Nov 1988–Feb 1989)](/memoir/chapter-8)** (`lakis-athanasiou.github.io/memoir/chapter-8/`) — Boxes ticked, entering the City.
 
-## Experience & Education Summary
+# Experience & Education Summary
 
 ### Academic Foundation (1970 – 1979)
 - **University College, Oxford (1975 - 1979):** Open Scholarship in Chemistry (MA), ranked second across the university in Chemistry Preliminary Examinations, completed a Part II theoretical chemistry thesis under Professor Norman March and earned a Half-Blue in the hammer throw.
@@ -90,7 +90,7 @@ Before entering the City in November 1988, he worked in supply planning and refi
 - **Corporate Broking & M&A Defence (1989 - 1998):** Built UBS Phillips & Drew's corporate broking franchise across UK water utilities, securing mandates for Severn Trent, Welsh Water (Hyder), and Thames Water alongside existing client South West Water while maintaining research independence that cost UBS the Southern Water brokership after critical coverage. UBS stepped back temporarily from Severn Trent to defend South West Water against 1996 takeover bids from Severn Trent and Wessex Water, with defence using EV/RCV analysis; the MMC blocked both bids and Severn Trent subsequently reinstated UBS.
 - **Institutional Rankings & Global Franchise Leadership (1989 – 2000):** Ranked #1 UK Water Analyst in Extel (and #1 among the water companies themselves) and #1 in Institutional Investor (February 1998), before building and leading Commerzbank Securities’ global utilities equity research and specialist sales franchise across the UK, Europe, the United States, and Latin America.
 
-## Experience & Education Chronology
+# Experience & Education Chronology
 
 ### Equity Research Analyst, UK Utilities
 **Agency Partners LLP** | 2013 - Present | London, United Kingdom
