@@ -54,7 +54,7 @@ title: "Lakis Athanasiou — UK Utilities Equity Research Analyst"
 
 <p><strong>UK Utilities Equity Research Analyst | Agency Partners LLP | Regulated Capital Value (RCV), RoRE & Regulatory Credit Modelling | Ofwat & Ofgem Water and Energy Infrastructure</strong> (<a href="https://www.linkedin.com/in/lakis-athanasiou/" rel="me">LinkedIn</a> | <a href="https://github.com/lakis-athanasiou/" rel="me">GitHub</a>)</p>
 
-## Career Overview
+# Career Overview
 
 **Lakis (Pandelakis) Athanasiou** is a London based UK utilities equity research analyst with over four decades of experience across downstream oil operations, energy consulting, and institutional equity research. This site serves as a personal career archive and background record covering that period.
 
