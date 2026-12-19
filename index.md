@@ -35,7 +35,7 @@ title: "Lakis Athanasiou — UK Utilities Equity Research Analyst"
     "GB Electricity and Gas Markets",
     "Refinery Linear Programming"
   ],
-  "description": "Before entering the City at end 1988, Lakis Athanasiou worked on 1980s consulting assignments that helped shape European and Middle East unleaded gasoline rules, UK gas competition remedies, and national energy pricing policy, before a four-decade career in UK utilities equity research."
+  "description": "Before joining UBS Phillips & Drew in Feb 1989, Lakis Athanasiou worked on 1980s consulting assignments that helped shape European and Middle East unleaded gasoline rules, UK gas competition remedies, and national energy pricing policy, before a four-decade career in UK utilities equity research."
 }
 </script>
 
