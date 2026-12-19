@@ -73,18 +73,7 @@ Before entering the City in November 1988, he worked in supply planning and refi
   * **[Chapter 7: An Interlude and Coopers & Lybrand (Feb 1987–Nov 1988)](/memoir/chapter-7)** (`lakis-athanasiou.github.io/memoir/chapter-7/`) — Interlude, World Bank Pakistan gas tariffs, the 1988 British Gas MMC inquiry, EKO.
   * **[Chapter 8: Pivot to the City - Morgan Grenfell and Redundancy (Nov 1988–Feb 1989)](/memoir/chapter-8)** (`lakis-athanasiou.github.io/memoir/chapter-8/`) — Boxes ticked, entering the City.
 
-# Experience & Education Summary
-
-### Academic Foundation (1970 – 1979)
-- **University College, Oxford (1975 - 1979):** Open Scholarship in Chemistry (MA), ranked second across the university in Chemistry Preliminary Examinations, completed a Part II theoretical chemistry thesis under Professor Norman March and earned a Half-Blue in the hammer throw.
-- **Preston Manor Senior High (1970 - 1975):** Completed A-level and S-level mathematics one to two years ahead of cohort at a Brent state comprehensive, achieving five Grade A A-Levels (Pure, Applied, and Higher Maths; Physics; Chemistry) and two Grade 1 S-Levels (Applied Maths and Chemistry). Awarded an unconditional offer to Oxford prior to the entrance examination, subsequently sitting the optional exam to win an Open Scholarship.
-
-### Pre-City Energy & Consulting Career (1980 – 1988)
-- **Coopers & Lybrand (1987 – 1988):** Authored Pakistan national gas pricing policy for a World Bank mission; audited industrial gas pricing during the 1988 British Gas Monopolies and Mergers Commission (MMC) inquiry; advised on restructuring EKO in Greece.
-- **Arthur D. Little (1983 – 1987):** Member of the London and Cambridge, Mass. team executing European refinery by refinery linear programming (LP) models to determine the cost of transitioning to unleaded gasoline for West Germany's Umweltbundesamt (ahead of Council Directive 85/210/EEC). Member of team conducting similar work for transitioning to unleaded gasoline at Aramco refineries for Saudi Arabia's Meteorology and Environmental Protection Administration (MEPA). Oil, gas and refinery advisory work for Gasunie, Statoil, sovereign oil producers and independent oil companies.
-- **Mobil Oil UK (1980 – 1983):** Rotated across refinery scheduling at Coryton covering fuels around fluid catalytic cracking (FCC) commissioning and North Sea Beryl lubes trials, supply operations, and bulk product location exchanges.
-
-### Sector Wide Analytical Contributions
+# Sector Wide Analytical Contributions
 - **EV/RCV Valuation Framework (1989 – 1990s):** At UBS Phillips & Drew following the November 1989 water privatisation, translated Ian Byatt's Regulatory Capital Value (RCV, also termed RAV or RAB) construct through the 1992–1994 PR94 review into the standard EV/RCV equity valuation benchmark, replacing distorted Historical Cost Accounting (HCA) earnings and dividend yield metrics. Applied the framework across the 1996 South West Water takeover defence and the 1997 Windfall Tax.
 - **RoRE & Dividend Capability Decomposition (2008):** Developed a cashflow decomposition (Yield = Dividend / [RCV(1 - G)] = [(Return - G * CoD)/(1 - G)] - g + [dG / (1 - G)]) to parametrise utility models and isolate the three drivers of sustainable equity distributions (definitions below in Evolution Securities). Introduced during the 2008 credit crisis to test whether utility dividends were self funding or debt financed.
 - **Credit Integrated Equity & Index Linked Debt Modelling (2000s–Present):** Following the post 2000 shift toward leveraged utility balance sheets, integrated Moody's and S&P credit rating frameworks and index linked debt accretion directly into equity valuation and regulatory stress testing models, including Ofgem RIIO-T1 and Ofwat PR14 modelling for the European Investment Bank.
