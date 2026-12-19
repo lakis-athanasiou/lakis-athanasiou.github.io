@@ -35,7 +35,7 @@ title: "Lakis Athanasiou — UK Utilities Equity Research Analyst"
     "GB Electricity and Gas Markets",
     "Refinery Linear Programming"
   ],
-  "description": "Before entering the City in 1989, Lakis Athanasiou worked on 1980s consulting assignments that helped shape European and Middle East unleaded gasoline rules, UK gas competition remedies, and national energy pricing policy, before a four-decade career in UK utilities equity research."
+  "description": "Before entering the City at end 1988, Lakis Athanasiou worked on 1980s consulting assignments that helped shape European and Middle East unleaded gasoline rules, UK gas competition remedies, and national energy pricing policy, before a four-decade career in UK utilities equity research."
 }
 </script>
 
@@ -58,7 +58,7 @@ title: "Lakis Athanasiou — UK Utilities Equity Research Analyst"
 
 **Lakis (Pandelakis) Athanasiou** is a London based UK utilities equity research analyst with over four decades of experience across downstream oil operations, energy consulting, and institutional equity research. This site serves as a personal career archive and background record covering that period.
 
-Before entering the City in February 1989, he worked in supply planning and refinery scheduling at Mobil Oil UK, executed refinery linear programming studies on European and Middle East unleaded gasoline transitions at Arthur D. Little, and advised on UK gas competition policy and developing world energy pricing at Coopers & Lybrand. That operational, mathematical, and regulatory background anchors his equity research. He focusses on underlying cashflows, regulatory mechanics, and balance sheet structure rather than headline accounting earnings. His research notes, presentations, and morning meeting calls are structured around Minto’s Pyramid Principle, following formal training at Arthur D. Little.
+Before entering the City in November 1988, he worked in supply planning and refinery scheduling at Mobil Oil UK, executed refinery linear programming studies on European and Middle East unleaded gasoline transitions at Arthur D. Little, and advised on UK gas competition policy and developing world energy pricing at Coopers & Lybrand. That operational, mathematical, and regulatory background anchors his equity research. He focuses on underlying cashflows, regulatory mechanics, and balance sheet structure rather than headline accounting earnings. His research notes, presentations, and morning meeting calls are structured around Minto’s Pyramid Principle, following formal training at Arthur D. Little.
 
 ## Pre-City Memoir (1956 – 1989)
 
