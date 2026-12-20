@@ -114,8 +114,8 @@ Before joining UBS Phillips & Drew in Feb 1989, he worked in supply planning and
 - **Capital Structure & Credit Integrated Valuation:** Broadened analytical scope in regulated utilities to address the post 2000 shift toward balance sheet leverage, integrating credit rating agency frameworks (Moody's, S&P) and debt investor perspectives directly into equity valuation models while parametrising metrics to isolate cashflow drivers. Demonstrating how regulatory limits on gearing tax shields undermined private equity financial engineering, and warning in October 2006 that infrastructure fund bids were inflating an eventual unsustainable valuation bubble.
 
 ### Career break
-**Sabbatical** | 2000 - 2005 | London, United Kingdom<br>
-- Took a planned five year sabbatical following Commerzbank's exit from global cash equities, stepping back from active job hunting before returning to institutional equity research in 2005 when approached by Collins Stewart to analyse British Energy.
+**Career Break** | 2000 - 2005 | London, United Kingdom<br>
+- Took a five year career break following Commerzbank's exit from global cash equities, stepping back from active job seeking before returning to institutional equity research in 2005 when commissioned by Collins Stewart to analyse British Energy.
 
 ### Global Head of Utilities Equity Research & Specialist Sales
 **Commerzbank Securities** | 1998 - 2000 | London, United Kingdom
