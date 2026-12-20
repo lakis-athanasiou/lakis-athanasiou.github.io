@@ -10,11 +10,4 @@ social:
     - https://www.linkedin.com/in/lakis-athanasiou
     - https://github.com/lakis-athanasiou
 plugins:
-  - jekyll-sitemap
   - jekyll-seo-tag
-defaults:
-  - scope:
-      path: "google2ddd794c8e2079fc.html"
-    values:
-      sitemap: false
- 
