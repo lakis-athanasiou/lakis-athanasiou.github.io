@@ -2,7 +2,7 @@
 title: "3. Oxford (1975–1979) | Lakis Athanasiou"
 ---
 
-[← Previous Chapter](/memoir/chapter-2) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-4)
+[← Previous Chapter](/memoir/chapter-2/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-4/)
 
 ---
 
@@ -38,4 +38,4 @@ One acquaintance in our year, not a close friend but a really nice guy, a large,
 
 ---
 
-[← Previous Chapter](/memoir/chapter-2) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-4)
+[← Previous Chapter](/memoir/chapter-2/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-4/)
