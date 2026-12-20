@@ -119,7 +119,7 @@ Took a planned five year sabbatical following Commerzbank's exit from global cas
 
 ### Global Head of Utilities Equity Research & Specialist Sales
 **Commerzbank Securities** | 1998 - 2000 | London, United Kingdom
-- **Global Research Franchise Build:** Recruited, built, and led a 9 person global utilities equity research and specialist sales team across London, Continental Europe, the United States, and Latin America during Commerzbank Securities’ build out in cash equities. The utilities team was the first major hire and provided credibility for Commerzbank to attract other sector teams. 
+- **Global Research Franchise Build:** Recruited, built, and led a 9 person global utilities equity research and specialist sales team across London, Continental Europe, the United States, and Latin America during Commerzbank Securities’ build out in cash equities. The utilities team was the first major team hire in London. 
 - **Multi Disciplinary Recruitment & Specialist Sales:**  Assembled a cross disciplinary franchise combining experienced UBS sector analysts, utility economists recruited from Oxera, US consultants and dedicated specialist sales, while acting concurrently in specialist utilities sales to UK and European institutional fund managers.
 - **Institutional Rankings:** Achieved a top-tier ranking in Extel with the newly built European utilities franchise.
 - **Global Expansion & Strategic Retrenchment:** Initiated recruitment to expand utilities research coverage into Russia and Japan prior to Commerzbank's exit from global cash equities.
