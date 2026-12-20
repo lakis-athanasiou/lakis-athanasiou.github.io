@@ -1,8 +1,8 @@
 ---
-title: "2. A levels and Entry to Oxford (1972–1975) | Lakis Athanasiou"
+title: "2. A-levels and Entry to Oxford (1972–1975) | Lakis Athanasiou"
 ---
 
-[← Previous Chapter](/memoir/chapter-1) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-3)
+[← Previous Chapter](/memoir/chapter-1/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-3/)
 
 ---
 
@@ -40,4 +40,4 @@ In any event, I sat the Oxford entrance exam in November 1974 and won an Open Sc
 
 ---
 
-[← Previous Chapter](/memoir/chapter-1) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-3)
+[← Previous Chapter](/memoir/chapter-1/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-3/)
