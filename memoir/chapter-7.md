@@ -34,7 +34,7 @@ Closer to home, I was part of the Coopers & Lybrand team advising British Gas du
 
 When we laid this out for the senior C&L regulatory economist advising on the inquiry, he declared it completely defensible because personalised price discrimination prevented deadweight loss and preserved output, approximating textbook Pareto optimality. I could see why he argued that. Total volume was not restricted. Yet I sensed instinctively that something was wrong, even if I could not yet articulate why. It was only in later years that I understood that whatever British Gas's revenue needs, any UK competition authority was bound to look askance at an entrenched monopolist using bespoke, opaque pricing to capture virtually the entire economic rent between gas and alternative fuels. The 1988 MMC report duly hammered British Gas and forced published tariff schedules.
 
-## The Joys of State Ownership (1988)
+## The Joys of State Ownership - Among the Καλαμαράες (1988)
 
 The third memorable assignment took me to Athens with a corporate finance colleague to advise on operational diagnostics and restructuring at EKO, the Greek state oil company formed out of the nationalised Esso refining and marketing business. Mapping workflows and decision lines inside EKO was an eye-opener. As a state enterprise it maintained two parallel management tiers: one set of managers allied to the ruling party sitting inside the offices making whatever decisions they could; and a second set allied to the opposition sitting at desks outside, tracking the incumbent, and ready to swap seats the moment a general election changed the government.
 
