@@ -2,7 +2,7 @@
 title: "1. New Cross to Preston Manor: Early Years and Schooling (1956–1972) | Lakis Athanasiou"
 ---
 
-[← Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-2)
+[← Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-2/)
 
 ---
 
@@ -56,4 +56,4 @@ At the end of the summer term, for whatever reason possessed him, my maths teach
 
 ---
 
-[← Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-2)
+[← Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-2/)
