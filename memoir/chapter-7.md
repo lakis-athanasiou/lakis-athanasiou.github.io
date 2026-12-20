@@ -43,4 +43,4 @@ I conducted every interview with directors and senior staff in English. Attempti
 
 ---
 
-[← Previous Chapter](/memoir/chapter-6) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-8)
+[← Previous Chapter](/memoir/chapter-6/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-8/)
