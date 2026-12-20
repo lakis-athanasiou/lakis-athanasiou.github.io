@@ -64,14 +64,14 @@ Before joining UBS Phillips & Drew in Feb 1989, he worked in supply planning and
 # Pre-City Memoir (1956 – 1989)
 
 * **[Before the City (1956 – 1989)](/memoir/)** (`lakis-athanasiou.github.io/memoir/`) — Eight autobiographical essays covering early life in London, Oxford University, oil operations, and energy consulting before entering the City in February 1989:
-  * **[Chapter 1: New Cross to Preston Manor (1956–1972)](/memoir/chapter-1)** (`lakis-athanasiou.github.io/memoir/chapter-1/`) — Early London schooling, state comprehensive acceleration, and early mathematics.
-  * **[Chapter 2: A-Levels and Entry to Oxford (1972–1975)](/memoir/chapter-2)** (`lakis-athanasiou.github.io/memoir/chapter-2/`) — Self-taught mathematics A-levels and winning an unconditional Open Scholarship to University College, Oxford.
-  * **[Chapter 3: Oxford University (1975–1979)](/memoir/chapter-3)** (`lakis-athanasiou.github.io/memoir/chapter-3/`) — Theoretical chemistry under Norman March, athletics Half-Blue, and university life.
-  * **[Chapter 4: Finding a Job (1979–1980)](/memoir/chapter-4)** (`lakis-athanasiou.github.io/memoir/chapter-4/`) — Post-Oxford graduate recruitment and joining Mobil Oil UK.
-  * **[Chapter 5: Mobil Oil UK (1980–1983)](/memoir/chapter-5)** (`lakis-athanasiou.github.io/memoir/chapter-5/`) — Coryton refinery scheduling, fluid catalytic cracking, and multi-leg oil swaps.
-  * **[Chapter 6: Arthur D. Little (1983–1987)](/memoir/chapter-6)** (`lakis-athanasiou.github.io/memoir/chapter-6/`) — European and Saudi unleaded petrol linear programming, gas economics, and Minto Pyramid training.
-  * **[Chapter 7: An Interlude and Coopers & Lybrand (Feb 1987–Nov 1988)](/memoir/chapter-7)** (`lakis-athanasiou.github.io/memoir/chapter-7/`) — Interlude, World Bank Pakistan gas tariffs, the 1988 British Gas MMC inquiry, EKO.
-  * **[Chapter 8: Pivot to the City - Morgan Grenfell and Redundancy (Nov 1988–Feb 1989)](/memoir/chapter-8)** (`lakis-athanasiou.github.io/memoir/chapter-8/`) — Boxes ticked, entering the City.
+  * **[Chapter 1: New Cross to Preston Manor (1956–1972)](/memoir/chapter-1/)** (`lakis-athanasiou.github.io/memoir/chapter-1/`) — Early London schooling, state comprehensive acceleration, and early mathematics.
+  * **[Chapter 2: A-Levels and Entry to Oxford (1972–1975)](/memoir/chapter-2/)** (`lakis-athanasiou.github.io/memoir/chapter-2/`) — Self-taught mathematics A-levels and winning an unconditional Open Scholarship to University College, Oxford.
+  * **[Chapter 3: Oxford University (1975–1979)](/memoir/chapter-3/)** (`lakis-athanasiou.github.io/memoir/chapter-3/`) — Theoretical chemistry under Norman March, athletics Half-Blue, and university life.
+  * **[Chapter 4: Finding a Job (1979–1980)](/memoir/chapter-4/)** (`lakis-athanasiou.github.io/memoir/chapter-4/`) — Post-Oxford graduate recruitment and joining Mobil Oil UK.
+  * **[Chapter 5: Mobil Oil UK (1980–1983)](/memoir/chapter-5/)** (`lakis-athanasiou.github.io/memoir/chapter-5/`) — Coryton refinery scheduling, fluid catalytic cracking, and multi-leg oil swaps.
+  * **[Chapter 6: Arthur D. Little (1983–1987)](/memoir/chapter-6/)** (`lakis-athanasiou.github.io/memoir/chapter-6/`) — European and Saudi unleaded petrol linear programming, gas economics, and Minto Pyramid training.
+  * **[Chapter 7: An Interlude and Coopers & Lybrand (Feb 1987–Nov 1988)](/memoir/chapter-7/)** (`lakis-athanasiou.github.io/memoir/chapter-7/`) — Interlude, World Bank Pakistan gas tariffs, the 1988 British Gas MMC inquiry, EKO.
+  * **[Chapter 8: Pivot to the City - Morgan Grenfell and Redundancy (Nov 1988–Feb 1989)](/memoir/chapter-8/)** (`lakis-athanasiou.github.io/memoir/chapter-8/`) — Boxes ticked, entering the City.
 
 # Sector Wide Analytical Contributions
 - **EV/RCV Valuation Framework (1989 – 1990s):** At UBS Phillips & Drew following the November 1989 water privatisation, and as Ian Byatt developed the Regulatory Capital Value (RCV, also termed RAV or RAB) concept through the 1992–1994 PR94 review, consistently championed EV/RCV to value the water companies, over distorted Historical Cost Accounting (HCA) earnings and cashflow multiples and dividend yields. Applied the framework across the 1996 South West Water takeover defence and the 1997 Windfall Tax.
