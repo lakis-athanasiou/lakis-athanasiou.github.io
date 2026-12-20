@@ -41,4 +41,4 @@ My remaining two rotations covered day-to-day phone logistics in Supply Operatio
 
 ---
 
-[← Previous Chapter](/memoir/chapter-4) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-6)
+[← Previous Chapter](/memoir/chapter-4/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-6/)
