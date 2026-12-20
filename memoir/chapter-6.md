@@ -2,7 +2,7 @@
 title: "6. Arthur D. Little: Oil and Gas Consulting (1983–1987) | Lakis Athanasiou"
 ---
 
-[← Previous Chapter](/memoir/chapter-5) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-7)
+[← Previous Chapter](/memoir/chapter-5/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-7/)
 
 ---
 
@@ -41,4 +41,4 @@ Looking back, I learned more about how to structure and analyse complex industri
 
 ---
 
-[← Previous Chapter](/memoir/chapter-5) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-7)
+[← Previous Chapter](/memoir/chapter-5/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-7/)
