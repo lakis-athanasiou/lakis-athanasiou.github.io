@@ -2,7 +2,7 @@
 title: "4. Finding a Job (1979–1980) | Lakis Athanasiou"
 ---
 
-[← Previous Chapter](/memoir/chapter-3) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-5)
+[← Previous Chapter](/memoir/chapter-3/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-5/)
 
 ---
 
@@ -29,4 +29,4 @@ Above all, I realised I had a sharp asymmetry in how I read people. When I had n
 
 ---
 
-[← Previous Chapter](/memoir/chapter-3) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-5)
+[← Previous Chapter](/memoir/chapter-3/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-5/)
