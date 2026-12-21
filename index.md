@@ -114,15 +114,15 @@ Before joining UBS Phillips & Drew in Feb 1989, he worked in supply planning and
 - **Capital Structure & Credit Integrated Valuation:** Broadened analytical scope in regulated utilities to address the post 2000 shift toward balance sheet leverage, integrating credit rating agency frameworks (Moody's, S&P) and debt investor perspectives directly into equity valuation models while parametrising metrics to isolate cashflow drivers. Demonstrating how regulatory limits on gearing tax shields undermined private equity financial engineering, and warning in October 2006 that infrastructure fund bids relied on aggressive leverage assumptions that were incompatible with regulatory tax shield limits and long-term financeability.
 
 ### Career break
-**Career Break** | 2000 - 2005 | London, United Kingdom<br>
-- Took a five year career break following Commerzbank's exit from global cash equities, stepping back from active job seeking before returning to institutional equity research in 2005 when commissioned by Collins Stewart to analyse British Energy.
+**Career Break** | 2000 - 2005 | London, United Kingdom
+- Took a five year career break following departure from Commerzbank Securities, stepping back from active job seeking before returning to institutional equity research in 2005 when commissioned by Collins Stewart to analyse British Energy following its relisting.
 
 ### Global Head of Utilities Equity Research & Specialist Sales
 **Commerzbank Securities** | 1998 - 2000 | London, United Kingdom
 - **Global Research Franchise Build:** Recruited, built, and led a 9 person global utilities equity research and specialist sales team across London, Continental Europe, the United States, and Latin America during Commerzbank Securities’ build out in cash equities. The utilities team was the first major team hire in London. 
 - **Multi Disciplinary Recruitment & Specialist Sales:**  Assembled a cross disciplinary franchise combining experienced UBS sector analysts, utility economists recruited from Oxera, US consultants and dedicated specialist sales, while acting concurrently in specialist utilities sales to UK and European institutional fund managers.
 - **Institutional Rankings:** Achieved a top-tier ranking in Extel with the newly built European utilities franchise.
-- **Global Expansion & Strategic Retrenchment:** Initiated recruitment to expand utilities research coverage into Russia and Japan prior to Commerzbank's exit from global cash equities.
+- **Global Expansion & Strategic Retrenchment:** Initiated recruitment in Moscow and Tokyo to expand utilities research coverage into Russia and Japan before Russian market headwinds and strategic uncertainty around Commerzbank's cash equities ambitions in 2000 halted further global expansion.
 
 ### UK Water Equity Research Analyst
 **UBS Phillips & Drew/UBS** | Feb 1989 - 1998 | London, United Kingdom
