@@ -1,5 +1,5 @@
 ---
-title: "1. New Cross to Preston Manor: Early Years and Schooling (1956–1972) | Lakis Athanasiou"
+title: "1. New Cross to Preston Manor: Early Years and Schooling (1956–1972)"
 ---
 
 [← Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-2/)
