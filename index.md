@@ -1,5 +1,5 @@
 ---
-title: "Lakis Athanasiou - UK Utilities Equity Research Analyst"
+title: "UK Utilities Equity Research Analyst"
 ---
 <script type="application/ld+json">
 {
