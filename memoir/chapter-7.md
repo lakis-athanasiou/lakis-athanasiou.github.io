@@ -1,5 +1,5 @@
 ---
-title: "7. An Interlude and Coopers & Lybrand (Feb 1987–Nov 1988) | Lakis Athanasiou"
+title: "7. An Interlude and Coopers & Lybrand (Feb 1987–Nov 1988)"
 ---
 
 [← Previous Chapter](/memoir/chapter-6/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-8/)
