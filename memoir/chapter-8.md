@@ -1,5 +1,5 @@
 ---
-title: "8. Pivot to the City - Morgan Grenfell and Redundancy (Nov 1988–Feb 1989) | Lakis Athanasiou"
+title: "8. Pivot to the City - Morgan Grenfell and Redundancy (Nov 1988–Feb 1989)"
 ---
 
 [← Previous Chapter](/memoir/chapter-7/) | [Before the City](/memoir/)
