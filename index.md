@@ -15,25 +15,16 @@ title: "Lakis Athanasiou - UK Utilities Equity Research Analyst"
     "https://www.linkedin.com/in/lakis-athanasiou/",
     "https://uk.linkedin.com/in/lakis-athanasiou/",
     "https://github.com/lakis-athanasiou/"      
-    ],
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Agency Partners LLP",
-    "url": "https://agencypartners.co.uk"
-  },
-  "alumniOf": [
-    {
-      "@type": "CollegeOrUniversity",
-      "name": "University College, Oxford",
-      "sameAs": "https://ox.ac.uk"
-   },
+  ],
+ "worksFor": [
     {
       "@type": "Organization",
-      "name": "UBS Phillips & Drew"
+      "name": "Agency Partners LLP",
+      "url": "https://agencypartners.co.uk"
     },
     {
       "@type": "Organization",
-      "name": "Commerzbank Securities"
+      "name": "Evolution Securities"
     },
     {
       "@type": "Organization",
@@ -41,7 +32,11 @@ title: "Lakis Athanasiou - UK Utilities Equity Research Analyst"
     },
     {
       "@type": "Organization",
-      "name": "Evolution Securities"
+      "name": "Commerzbank Securities"
+    },
+    {
+      "@type": "Organization",
+      "name": "UBS Phillips & Drew"
     },
     {
       "@type": "Organization",
@@ -56,6 +51,23 @@ title: "Lakis Athanasiou - UK Utilities Equity Research Analyst"
       "name": "Mobil Oil UK"
     }
   ],
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University College, Oxford",
+      "sameAs": "https://ox.ac.uk"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "name": "Preston Manor Senior High"
+    }
+  ],
+  "award": [
+    "#1 UK Water Analyst — Extel Survey",
+    "#1 UK Water Analyst — Institutional Investor Survey (1991, Feb 1998)",
+    "Open Scholar in Chemistry — University College, Oxford",
+    "Oxford University Half-Blue (Hammer Throw)"
+  ],  
   "knowsAbout": [
     "UK Utilities Equity Research",
     "Regulatory Capital Value (RCV)",
