@@ -1,5 +1,5 @@
 ---
-title: "5. Mobil Oil UK: Coryton Refinery and Petroleum Alley (1980–1983) | Lakis Athanasiou"
+title: "5. Mobil Oil UK: Coryton Refinery and Petroleum Alley (1980–1983)"
 ---
 
 [← Previous Chapter](/memoir/chapter-4/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-6/)
