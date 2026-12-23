@@ -1,5 +1,6 @@
 ---
-title: "Before the City (1956–1989) | Lakis Athanasiou"
+title: "Before the City (1956–1989)"
+description: "Eight autobiographical essays by Lakis Athanasiou covering London schooling, Oxford University, Mobil Oil UK, Arthur D. Little, and Coopers & Lybrand (1956–1989)."
 ---
 
 # Before the City (1956–1989)
