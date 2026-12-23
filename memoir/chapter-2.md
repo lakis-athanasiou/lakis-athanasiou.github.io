@@ -1,5 +1,5 @@
 ---
-title: "2. A-levels and Entry to Oxford (1972–1975) | Lakis Athanasiou"
+title: "2. A-levels and Entry to Oxford (1972–1975)"
 ---
 
 [← Previous Chapter](/memoir/chapter-1/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-3/)
