@@ -1,5 +1,5 @@
 ---
-title: "6. Arthur D. Little: Oil and Gas Consulting (1983–1987) | Lakis Athanasiou"
+title: "6. Arthur D. Little: Oil and Gas Consulting (1983–1987)"
 ---
 
 [← Previous Chapter](/memoir/chapter-5/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-7/)
