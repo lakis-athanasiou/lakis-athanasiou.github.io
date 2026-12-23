@@ -5,10 +5,12 @@ title: "Lakis Athanasiou - UK Utilities Equity Research Analyst"
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://lakis-athanasiou.github.io"/,
   "name": "Lakis Athanasiou",
-  "alternateName": "Pandelakis Athanasiou",
+  "alternateName": ["Pandelakis Athanasiou", "Lakis (Pandelakis) Athanasiou"],
   "jobTitle": "UK Utilities Equity Research Analyst",
   "url": "https://lakis-athanasiou.github.io/",
+  "mainEntityOfPage": "https://lakis-athanasiou.github.io/",
   "sameAs": [
     "https://www.linkedin.com/in/lakis-athanasiou/",
     "https://uk.linkedin.com/in/lakis-athanasiou/",
@@ -22,7 +24,36 @@ title: "Lakis Athanasiou - UK Utilities Equity Research Analyst"
   "alumniOf": [
     {
       "@type": "CollegeOrUniversity",
-      "name": "University College, Oxford"
+      "name": "University College, Oxford",
+      "sameAs": "https://ox.ac.uk"
+   },
+    {
+      "@type": "Organization",
+      "name": "UBS Phillips & Drew"
+    },
+    {
+      "@type": "Organization",
+      "name": "Commerzbank Securities"
+    },
+    {
+      "@type": "Organization",
+      "name": "Collins Stewart"
+    },
+    {
+      "@type": "Organization",
+      "name": "Evolution Securities"
+    },
+    {
+      "@type": "Organization",
+      "name": "Coopers & Lybrand"
+    },
+    {
+      "@type": "Organization",
+      "name": "Arthur D. Little"
+    },
+    {
+      "@type": "Organization",
+      "name": "Mobil Oil UK"
     }
   ],
   "knowsAbout": [
@@ -31,13 +62,13 @@ title: "Lakis Athanasiou - UK Utilities Equity Research Analyst"
     "Return on Regulated Equity (RoRE)",
     "Ofwat Price Reviews",
     "Ofgem RIIO Price Controls",
-    "Regulatory Credit Modelling",
-    "GB Electricity and Gas Markets",
+    "Regulatory Credit Modelling (Moody's PMICR, S&P FFO/Debt)",
+    "GB Wholesale Electricity and Global Gas/LNG Markets",
     "Refinery Linear Programming"
-  ],
-  "description": "Before joining UBS Phillips & Drew in Feb 1989, Lakis Athanasiou worked on 1980s consulting assignments that helped shape European and Middle East unleaded gasoline rules, UK gas competition remedies, and national energy pricing policy, before a four-decade career in UK utilities equity research."
+     ],
+  "description": "London-based UK utilities equity research analyst at Agency Partners LLP with over four decades of experience across downstream oil operations (Mobil Oil UK), international energy consulting (Arthur D. Little, Coopers & Lybrand), and institutional equity research (UBS Phillips & Drew, Commerzbank, Collins Stewart, Evolution Securities, Agency Partners)."
 }
-</script>
+ </script>
 
 <style>
   .markdown-body h2, h2 {
