@@ -1,5 +1,5 @@
 ---
-title: "3. Oxford (1975–1979) | Lakis Athanasiou"
+title: "3. Oxford (1975–1979)"
 ---
 
 [← Previous Chapter](/memoir/chapter-2/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-4/)
