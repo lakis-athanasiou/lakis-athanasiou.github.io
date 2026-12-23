@@ -5,7 +5,7 @@ title: "Lakis Athanasiou - UK Utilities Equity Research Analyst"
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://lakis-athanasiou.github.io"/,
+  "@id": "https://lakis-athanasiou.github.io/",
   "name": "Lakis Athanasiou",
   "alternateName": ["Pandelakis Athanasiou", "Lakis (Pandelakis) Athanasiou"],
   "jobTitle": "UK Utilities Equity Research Analyst",
