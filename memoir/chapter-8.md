@@ -16,7 +16,7 @@ I resigned from Coopers & Lybrand, served my month's notice, and joined Morgan G
 ## The City Experience Box Ticked. I was Inside! (Dec 1988-Feb 1989)
 
 With the redundancy pay, it was the most money I ever made up to then in such a short period of time. But, I was now on the City radar, and it suddenly became a lot easier. I had established City credentials - one week at Morgan Grenfell - hah! C&L tried to get me back, but I was City bound.
-By February 1989, I joined UBS Phillips & Drew. Electricity was covered by another analyst, who I developed deep respect for. And British Gas was with the Oil team. Me, I got “and oh, by the way, you can do water as well”. Which set me up for the next ten years.
+By February 1989, I joined UBS Phillips & Drew. Electricity was covered by another analyst, a guy I came to respect deeply. And British Gas was with the Oil team. Me, I got “and oh, by the way, you can do water as well”. Which set me up for the next ten years.
 
 ---
 
