@@ -1,5 +1,5 @@
 ---
-title: "4. Finding a Job (1979–1980) | Lakis Athanasiou"
+title: "4. Finding a Job (1979–1980)"
 ---
 
 [← Previous Chapter](/memoir/chapter-3/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-5/)
