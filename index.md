@@ -100,7 +100,7 @@ title: "UK Utilities Equity Research Analyst"
 
 # Career Overview
 
-**Lakis (Pandelakis) Athanasiou** is a London based UK utilities equity research analyst with over four decades of experience across downstream oil operations, energy consulting, and institutional equity research. This site serves as a personal career archive and background record covering that period.
+**Lakis Athanasiou** is a London based UK utilities equity research analyst with over four decades of experience across downstream oil operations, energy consulting, and institutional equity research. This site serves as a personal career archive and background record covering that period.
 
 Before joining UBS Phillips & Drew in Feb 1989, he worked in supply planning and refinery scheduling at Mobil Oil UK, executed refinery linear programming studies on European and Middle East unleaded gasoline transitions at Arthur D. Little, and advised on UK gas competition policy and developing world energy pricing at Coopers & Lybrand. That operational, mathematical, and regulatory background anchors his equity research. He focuses on underlying cashflows, regulatory mechanics, and balance sheet structure rather than headline accounting earnings. His research notes, presentations, and morning meeting calls are structured around Minto's Pyramid Principle, following formal training at Arthur D. Little.
 
