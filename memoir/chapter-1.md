@@ -52,7 +52,7 @@ In summer 1972, at the end of the fourth form, the top set sat early O-levels in
 
 By then, with my mother's backing, I stopped working weekends in Kilburn. Years later, my father said he wished I hadn't done quite so well at school so I could have stayed beside him in the restaurant. Yeah, I thought, working for his brothers. Talking later to bright friends from East Lane who had been postcode funnelled into a different comprehensive, an ex-secondary modern, I found they were sitting CSEs instead of O-levels. I realised what a narrow escape I had made.
 
-At the end of the summer term, for whatever reason possessed him, my maths teacher handed me an old textbook covering the entire A-level Pure Mathematics syllabus. In retrospect I think he just wanted me to glance over the first couple of chapters over the holidays to get a leg up on the O-level Additional Maths in fifth form after the summer holidays. I thought he wanted me to read through the whole thing!
+At the end of the summer term, for whatever reason possessed him, my maths teacher handed me an old textbook covering the entire A-level Pure Mathematics syllabus. In retrospect I think he just wanted me to glance over the first couple of chapters over the holidays to get a leg up on the O-level Additional Maths in fifth form after the summer holidays. I thought he wanted me to read through the whole thing.
 
 ---
 
