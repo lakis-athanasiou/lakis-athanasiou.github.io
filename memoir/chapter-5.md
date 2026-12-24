@@ -38,7 +38,12 @@ In my final week at Coryton, I was assigned to the pump crews. Clambering over 6
 
 My remaining two rotations covered day-to-day phone logistics in Supply Operations and routine projects in Supply Planning. Along the way, back end 1981, Mobil sent me for a week at New York headquarters and another week to a refining course (for non-refining staff) at the Paulsboro refinery in New Jersey. Mobil also introduced me to APL, the only computer language I ever learned. Once you stopped trying to visualise three-dimensional matrices and treated multi-dimensional arrays abstractly, APL was straightforward. For fun, I wrote a working linear program with full error reporting in six lines of code. The rotations were a steep learning curve which I liked. By 1983, however, I had settled into a "permanent" job in Supply Planning and was staring up at a slow corporate ladder. I was getting restless. I started looking through recruitment advertisements in the press, and an opening at Arthur D. Little caught my eye.
 
-
+<figure style="margin: 2rem 0;">
+  <img src="{{ '/memoir/images/paulsboro-1981.jpg' | relative_url }}" alt="Paulsboro refining course, Mobil Research and Development, New Jersey, November 1981" style="width: 100%; height: auto; display: block;">
+  <figcaption style="font-size: 0.9rem; color: #374151; margin-top: 0.6rem; line-height: 1.5;">
+    Paulsboro refining course, Mobil Research &amp; Development, New Jersey, November 1981. I am back row, second from right. Two places along to the left is Alison, who joined S&amp;D with me. As an aside. In an overwhelmingly male UK oil industry, our London head of department didn’t need government mandates or modern HR box-ticking. He simply hired the best brains he could find, recruiting a girl two years ahead of me, a guy and a girl the year before, and Alison and me in 1980.
+  </figcaption>
+</figure>
 ---
 
 [← Previous Chapter](/memoir/chapter-4/) | [Before the City](/memoir/) | [Next Chapter →](/memoir/chapter-6/)
