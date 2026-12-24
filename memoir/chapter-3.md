@@ -32,7 +32,7 @@ In my second year, during the 1977 Summer Eights, I rounded up a group of friend
 
 <figure style="margin: 2rem 0;">
   <img src="{{ '/memoir/images/aftereight-1977.jpg' | relative_url }}" alt="Summer eights 1977" style="width: 100%; height: auto; display: block;">
-  <figcaption style="font-size: 0.9rem; color: #374151; margin-top: 0.6rem; line-height: 1.5;">
+   <figcaption style="font-size: 0.9rem; font-style: italic; color: #374151; margin-top: 0.6rem; line-height: 1.5;">
    University College 7th VIII, Summer Eights, 1977. The "After Eight". Dressed in alternative black and red logoed t-shirts. Note the precision of the oars perfectly matching each other - hah! We were very strong though. I was No 7, bow side, red t-shirt. I had by then grown my beard which stayed with me throughout my career.
   </figcaption>
 </figure>
@@ -41,7 +41,7 @@ My closest friend, with whom I remained close for decades, later sharing family 
 
 One acquaintance in our year, not a close friend but a really nice guy, a large, quiet Scottish grammar-school mathematician, used to go salmon fishing during the holidays and bring back whole sides of smoked salmon at the start of term. Since he couldn't stand eating it himself, a few of us would turn up at his rooms armed with brown bread, unsalted butter, lemon juice, black pepper, and a bottle of Scotch as an exchange. Being in the same year, I occasionally wondered how I would have fared had I read maths and gone head-to-head with him; honestly, I think he would have beaten me comfortably, as pure mathematics was never my real passion. And he was good!
 
-To add salt to the "Yo-Yo Eight" wound. Albery, who was the tutor in charge of Univ Players, arranged a reunion Univ Players black tie college dinner, to which past associates were invited, in Spring 1978 (around the time he took the Imperial chair), including ex St Hilda's girls, that had been associated with Univ Players. Odd to have dinners at Univ with females present - but pleasant. Anyway, he arranged a game of charades. One was “the ascent of man”. The charade was, he stood at one end tall and imposing, the peak of human evolution, then other lads, stooping down lower and lower, until the end guy, me, with knuckles on floor grunting. Bastard!
+To add salt to the "Yo-Yo Eight" wound. Albery, who was the tutor in charge of Univ Players, arranged a reunion Univ Players black tie college dinner, to which past associates were invited, in Spring 1978 (around the time he took the Imperial chair), including ex St Hilda's girls, who had been associated with Univ Players. Odd to have dinners at Univ with females present - but pleasant. Anyway, Albery arranged a game of charades. One was “the ascent of man”. The charade was, he stood at one end tall and imposing, the peak of human evolution, then other lads, stooping down lower and lower, until the end guy, me, with knuckles on floor grunting. Bastard!
 
 ---
 
